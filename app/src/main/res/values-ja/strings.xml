@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- ナビゲーション -->
+    <string name="nav_home">ホーム</string>
+    <string name="nav_songs">曲</string>
+    <string name="nav_albums">アルバム</string>
+    <string name="nav_artists">アーティスト</string>
+    <string name="nav_playlists">プレイリスト</string>
+
+    <!-- タイトル -->
+    <string name="title_folders">フォルダ</string>
+    <string name="title_search">検索</string>
+    <string name="title_settings">設定</string>
+    <string name="title_queue">再生キュー</string>
+    <string name="title_favorites">お気に入り</string>
+    <string name="title_recently_played">最近再生した曲</string>
+    <string name="title_most_played">再生回数の多い曲</string>
+    <string name="title_recently_added">最近追加した曲</string>
+    <string name="title_now_playing">再生中</string>
+
+    <!-- あいさつ -->
+    <string name="greeting_morning">おはようございます</string>
+    <string name="greeting_afternoon">こんにちは</string>
+    <string name="greeting_evening">こんばんは</string>
+    <string name="greeting_subtitle">今日は何を聴きますか？</string>
+
+    <!-- 再生 -->
+    <string name="play">再生</string>
+    <string name="pause">一時停止</string>
+    <string name="next">次へ</string>
+    <string name="previous">前へ</string>
+    <string name="play_all">すべて再生</string>
+    <string name="shuffle_all">すべてシャッフル</string>
+    <string name="repeat_off">リピートオフ</string>
+    <string name="repeat_all">全曲リピート</string>
+    <string name="repeat_one">1曲リピート</string>
+    <string name="shuffle_on">シャッフルオン</string>
+    <string name="shuffle_off">シャッフルオフ</string>
+    <string name="playback_speed">再生速度</string>
+    <string name="speed_value">%1$s倍</string>
+    <string name="speed_normal">標準の速度</string>
+    <string name="speed_changed">カスタム速度</string>
+    <string name="speed_slower">遅く</string>
+    <string name="speed_faster">速く</string>
+    <string name="speed_reset">標準に戻す</string>
+    <string name="seek_forward_5">5秒進む</string>
+    <string name="seek_back_5">5秒戻る</string>
+
+    <!-- 曲の操作 -->
+    <string name="play_next">次に再生</string>
+    <string name="add_to_queue">キューに追加</string>
+    <string name="add_to_playlist">プレイリストに追加</string>
+    <string name="go_to_album">アルバムを開く</string>
+    <string name="go_to_artist">アーティストを開く</string>
+    <string name="song_info">曲の情報</string>
+    <string name="share">共有</string>
+    <string name="remove_from_playlist">プレイリストから削除</string>
+    <string name="remove_from_queue">キューから削除</string>
+    <string name="add_to_favorites">お気に入りに追加</string>
+    <string name="remove_from_favorites">お気に入りから削除</string>
+    <string name="more_options">その他のオプション</string>
+    <string name="back">戻る</string>
+
+    <!-- 並べ替え -->
+    <string name="sort_by">並べ替え</string>
+    <string name="sort_title">タイトル</string>
+    <string name="sort_artist">アーティスト</string>
+    <string name="sort_album">アルバム</string>
+    <string name="sort_duration">再生時間</string>
+    <string name="sort_date_added">追加日</string>
+    <string name="sort_name">名前</string>
+    <string name="sort_song_count">曲数</string>
+    <string name="sort_year">年</string>
+    <string name="sort_ascending">昇順</string>
+    <string name="sort_descending">降順</string>
+
+    <!-- 検索 -->
+    <string name="search_hint">曲、アルバム、アーティスト…</string>
+    <string name="search_empty_title">結果がありません</string>
+    <string name="search_empty_message">「%1$s」に一致するものは見つかりませんでした</string>
+    <string name="search_prompt">入力してライブラリを検索</string>
+
+    <!-- 権限 -->
+    <string name="permission_title">音楽へのアクセス</string>
+    <string name="permission_message">Aura がデバイスに保存された音声ファイルを読み取るには権限が必要です。データが端末の外に出ることはありません。</string>
+    <string name="permission_grant">権限を許可</string>
+    <string name="permission_denied_message">権限が拒否されました。システム設定から有効にできます。</string>
+    <string name="open_settings">設定を開く</string>
+
+    <!-- 空の状態 -->
+    <string name="empty_songs_title">音楽がまだありません</string>
+    <string name="empty_songs_message">デバイス内に音声ファイルが見つかりませんでした。</string>
+    <string name="empty_albums">アルバムがありません</string>
+    <string name="empty_artists">アーティストがいません</string>
+    <string name="empty_folders">フォルダがありません</string>
+    <string name="empty_playlists_title">プレイリストがまだありません</string>
+    <string name="empty_playlists_message">プレイリストを作成して、お気に入りの曲をまとめましょう。</string>
+    <string name="empty_playlist_message">このプレイリストは空です。</string>
+    <string name="empty_favorites_title">お気に入りがまだありません</string>
+    <string name="empty_favorites_message">曲のハートをタップすると、ここに保存されます。</string>
+    <string name="empty_queue">キューは空です</string>
+
+    <!-- プレイリスト -->
+    <string name="new_playlist">新しいプレイリスト</string>
+    <string name="save_queue_as_playlist">キューをプレイリストとして保存</string>
+    <string name="playlist_name">プレイリスト名</string>
+    <string name="rename_playlist">プレイリストの名前を変更</string>
+    <string name="delete_playlist">プレイリストを削除</string>
+    <string name="delete_playlist_message">「%1$s」を削除します。音声ファイルはそのまま残ります。</string>
+    <string name="delete_from_device">端末から削除</string>
+    <string name="delete_song_title">曲を削除しますか？</string>
+    <string name="delete_song_message">「%1$s」を端末から完全に削除します。元に戻すことはできません。</string>
+    <string name="msg_song_deleted">曲を端末から削除しました</string>
+    <string name="msg_song_delete_failed">Android がこの曲の削除を許可しませんでした</string>
+    <string name="create">作成</string>
+    <string name="cancel">キャンセル</string>
+    <string name="save">保存</string>
+    <string name="delete">削除</string>
+    <string name="rename">名前を変更</string>
+    <string name="close">閉じる</string>
+
+    <!-- トースト / スナックバー -->
+    <string name="msg_added_to_playlist">「%1$s」に追加しました</string>
+    <string name="msg_added_to_queue">キューに追加しました</string>
+    <string name="msg_playing_next">次に再生します</string>
+    <string name="msg_playlist_created">プレイリストを作成しました</string>
+
+    <!-- 設定 -->
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_theme_system">システムに合わせる</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_dynamic_color">ダイナミックカラー</string>
+    <string name="settings_dynamic_color_desc">壁紙の色を使用します（Android 12 以降）</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_system">システムのデフォルト</string>
+    <string name="settings_language_en">英語</string>
+    <string name="settings_language_es">スペイン語</string>
+
+    <string name="settings_library">ライブラリ</string>
+    <string name="settings_ignore_short">短いクリップをスキップ</string>
+    <string name="settings_ignore_short_desc">30 秒未満の音声ファイルを非表示にします</string>
+    <string name="settings_rescan">ライブラリを再スキャン</string>
+
+    <string name="settings_playback">再生</string>
+    <string name="settings_equalizer">イコライザー</string>
+    <string name="settings_equalizer_desc">システムのイコライザーを開きます</string>
+    <string name="settings_equalizer_unavailable">このデバイスで利用できるイコライザーはありません</string>
+    <string name="settings_skip_silence">無音をスキップ</string>
+    <string name="settings_skip_silence_desc">音声の無音部分を飛ばします</string>
+
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_version">バージョン %1$s</string>
+    <string name="settings_about_desc">広告なしのローカル音楽プレーヤー。インターネットは歌詞を検索するときにだけ使用します。</string>
+    <string name="about_credit">制作: Camilo Calderón</string>
+    <string name="about_credit_desc">Instagram でフォローしてください: @jotamilo12</string>
+
+    <!-- スリープタイマー -->
+    <string name="sleep_timer">スリープタイマー</string>
+    <string name="sleep_timer_minutes">%1$d 分</string>
+    <string name="sleep_timer_end_of_track">再生中の曲の終わりまで</string>
+    <string name="sleep_timer_active">%1$s後に停止</string>
+    <string name="sleep_timer_cancel">タイマーを解除</string>
+
+    <!-- 歌詞 -->
+    <string name="lyrics">歌詞</string>
+    <string name="lyrics_searching">歌詞を取得しています…</string>
+    <string name="lyrics_not_found_title">歌詞が見つかりません</string>
+    <string name="lyrics_not_found_message">この曲の歌詞は見つかりませんでした。ファイルのタイトルとアーティストのタグを確認してください。</string>
+    <string name="lyrics_error_title">接続エラー</string>
+    <string name="lyrics_error_message">歌詞サービスに接続できませんでした。インターネット接続を確認して、もう一度お試しください。</string>
+    <string name="lyrics_instrumental">インストゥルメンタル曲</string>
+
+    <!-- オンラインのアルバムアート -->
+    <string name="cover_search">アルバムアートを検索</string>
+    <string name="cover_found">アルバムアートをダウンロードしました</string>
+    <string name="cover_not_found">このアルバムのアートワークは見つかりませんでした</string>
+    <string name="cover_error">アートワークのサービスに接続できませんでした。接続を確認してください。</string>
+
+    <!-- 再生統計 -->
+    <string name="stats_title">リスニング統計</string>
+    <string name="stats_week">週</string>
+    <string name="stats_month">月</string>
+    <string name="stats_year">年</string>
+    <string name="stats_all">全期間</string>
+    <string name="stats_plays">再生回数</string>
+    <string name="stats_songs">曲数</string>
+    <string name="stats_artists">アーティスト数</string>
+    <string name="stats_minutes">再生した分数</string>
+    <string name="stats_minutes_value">%d 分</string>
+    <string name="stats_top_songs">よく聴いた曲</string>
+    <string name="stats_top_artists">よく聴いたアーティスト</string>
+    <string name="stats_top_albums">よく聴いたアルバム</string>
+    <string name="stats_number_one">あなたのNo.1</string>
+    <string name="stats_trend">アクティビティ</string>
+    <string name="stats_streak">連続日数</string>
+    <string name="stats_discoveries">初めて聴いた曲</string>
+    <string name="stats_busiest">最もよく聴いたのは %1$s で、%2$d 分でした。</string>
+    <string name="stats_change_up">前の期間より %d%% 多い</string>
+    <string name="stats_change_down">前の期間より %d%% 少ない</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">まだ何もありません</string>
+    <string name="stats_empty_message">音楽を再生すると、ここに統計が表示されます。</string>
+
+    <!-- イコライザー -->
+    <string name="eq_enable">イコライザーを有効にする</string>
+    <string name="eq_enable_desc">アプリで再生するすべての音に適用されます</string>
+    <string name="eq_custom">カスタム</string>
+    <string name="eq_bass_boost">低音ブースト</string>
+    <string name="eq_open_system">システムのイコライザーを開く</string>
+    <string name="eq_unavailable">このデバイスにはイコライザーがありません。</string>
+    <string name="settings_equalizer_own_desc">プリセット、バンド、低音ブースト</string>
+
+    <!-- ウィジェット -->
+    <string name="widget_description">ホーム画面から音楽を操作できます</string>
+    <string name="widget_idle">タップして開く</string>
+
+    <!-- テーマカラー -->
+    <string name="settings_accent">テーマカラー</string>
+    <string name="settings_accent_desc">アプリ全体のベースになる色を選びます</string>
+    <string name="settings_accent_dynamic_hint">色をタップすると壁紙の色ではなく自分の色を使います</string>
+
+    <!-- サウンドモード -->
+    <string name="sound_mode">サウンドモード</string>
+    <string name="sound_mode_normal">ノーマル</string>
+    <string name="sound_mode_karaoke">カラオケ</string>
+    <string name="sound_mode_podcast">ポッドキャスト</string>
+    <string name="sound_mode_normal_desc">録音されたままの音で再生します。</string>
+    <string name="sound_mode_karaoke_desc">メインボーカルを抑えて伴奏を残します。効果は録音状態によって異なります。低音とドラムはそのまま残ります。</string>
+    <string name="sound_mode_podcast_desc">声を前面に出して背景音を下げ、話を聞き取りやすくします。</string>
+
+    <!-- 着信音とアラーム -->
+    <string name="use_as_sound">着信音やアラームに使用</string>
+    <string name="use_as_ringtone">着信音に設定</string>
+    <string name="use_as_alarm">アラームに設定</string>
+    <string name="use_as_notification">通知音に設定</string>
+    <string name="msg_sound_set">設定しました。この曲が新しいサウンドです</string>
+    <string name="msg_sound_failed">Android がサウンドの変更を許可しませんでした</string>
+    <string name="msg_sound_permission">先に Aura にシステム設定の変更を許可してください</string>
+
+    <!-- おすすめミックス -->
+    <string name="title_mixes">あなたへのおすすめ</string>
+    <string name="mix_artist">%s ミックス</string>
+    <string name="mix_decade">%s年代</string>
+    <string name="mix_rediscover">再発見</string>
+    <string name="mix_favorites">お気に入りシャッフル</string>
+    <string name="mix_fresh">新着</string>
+    <string name="mix_most_played">ヘビーローテーション</string>
+    <string name="mix_save">プレイリストとして保存</string>
+
+    <string name="retry">再試行</string>
+    <string name="clear_queue">キューを空にする</string>
+    <string name="clear_queue_confirm">再生を停止してキューを空にします。プレイリストとお気に入りはそのまま残ります。</string>
+
+    <!-- 曲の情報 -->
+    <string name="info_title">タイトル</string>
+    <string name="info_artist">アーティスト</string>
+    <string name="info_album">アルバム</string>
+    <string name="info_track">トラック</string>
+    <string name="info_year">年</string>
+    <string name="info_duration">再生時間</string>
+    <string name="info_format">形式</string>
+    <string name="info_size">サイズ</string>
+    <string name="info_path">保存場所</string>
+
+    <!-- その他 -->
+    <string name="unknown_artist">不明なアーティスト</string>
+    <string name="unknown_album">不明なアルバム</string>
+    <string name="notification_channel_name">再生</string>
+    <string name="album_art">アルバムアートワーク</string>
+    <string name="loading_library">音楽を読み込んでいます…</string>
+    <string name="quick_shuffle">すべてシャッフル</string>
+    <string name="quick_favorites">お気に入り</string>
+    <string name="quick_folders">フォルダ</string>
+
+    <plurals name="songs_count">
+        <item quantity="other">%1$d 曲</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">%1$d 枚のアルバム</item>
+    </plurals>
+    <string name="playback_error_song">「%1$s」を再生できませんでした</string>
+    <string name="playback_error_generic">再生に問題があります</string>
+    <string name="sound_mode_experimental_note">実験的機能: オンにするとプレーヤーは特別なオーディオエンジンに切り替わります。赤い警告が出たり音が出なくなったりした場合は「ノーマル」に戻してください。標準エンジンがすぐに戻ります。</string>
+    <string name="sort_genre">ジャンル</string>
+    <string name="scan_genres">ジャンルを読み込み中…</string>
+    <string name="scan_finishing">ライブラリを整理中…</string>
+    <string name="scan_counter">%2$s 曲中 %1$s 曲</string>
+    <string name="widget_name_bar">プレーヤーバー</string>
+    <string name="widget_name_mini">アルバムアート</string>
+    <string name="widget_name_large">大きいプレーヤー</string>
+    <string name="widget_name_shuffle">シャッフル</string>
+    <string name="widget_desc_mini">1マスにジャケットと再生・一時停止</string>
+    <string name="widget_desc_large">大きなジャケット、お気に入り、すべての操作</string>
+    <string name="widget_desc_shuffle">1回タップでライブラリ全体をシャッフル再生</string>
+</resources>

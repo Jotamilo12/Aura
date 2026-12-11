@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- 탐색 -->
+    <string name="nav_home">홈</string>
+    <string name="nav_songs">곡</string>
+    <string name="nav_albums">앨범</string>
+    <string name="nav_artists">아티스트</string>
+    <string name="nav_playlists">플레이리스트</string>
+
+    <!-- 제목 -->
+    <string name="title_folders">폴더</string>
+    <string name="title_search">검색</string>
+    <string name="title_settings">설정</string>
+    <string name="title_queue">재생 대기열</string>
+    <string name="title_favorites">즐겨찾기</string>
+    <string name="title_recently_played">최근 재생</string>
+    <string name="title_most_played">많이 들은 곡</string>
+    <string name="title_recently_added">최근 추가</string>
+    <string name="title_now_playing">재생 중</string>
+
+    <!-- 인사말 -->
+    <string name="greeting_morning">좋은 아침이에요</string>
+    <string name="greeting_afternoon">좋은 오후예요</string>
+    <string name="greeting_evening">좋은 저녁이에요</string>
+    <string name="greeting_subtitle">어떤 음악을 들어볼까요?</string>
+
+    <!-- 재생 -->
+    <string name="play">재생</string>
+    <string name="pause">일시정지</string>
+    <string name="next">다음</string>
+    <string name="previous">이전</string>
+    <string name="play_all">전체 재생</string>
+    <string name="shuffle_all">전체 셔플 재생</string>
+    <string name="repeat_off">반복 끄기</string>
+    <string name="repeat_all">전체 반복</string>
+    <string name="repeat_one">한 곡 반복</string>
+    <string name="shuffle_on">셔플 켜짐</string>
+    <string name="shuffle_off">셔플 꺼짐</string>
+    <string name="playback_speed">재생 속도</string>
+    <string name="speed_value">%1$s배</string>
+    <string name="speed_normal">기본 속도</string>
+    <string name="speed_changed">사용자 지정 속도</string>
+    <string name="speed_slower">느리게</string>
+    <string name="speed_faster">빠르게</string>
+    <string name="speed_reset">기본으로 되돌리기</string>
+    <string name="seek_forward_5">5초 앞으로</string>
+    <string name="seek_back_5">5초 뒤로</string>
+
+    <!-- 곡 관련 동작 -->
+    <string name="play_next">다음에 재생</string>
+    <string name="add_to_queue">대기열에 추가</string>
+    <string name="add_to_playlist">플레이리스트에 추가</string>
+    <string name="go_to_album">앨범으로 이동</string>
+    <string name="go_to_artist">아티스트로 이동</string>
+    <string name="song_info">트랙 정보</string>
+    <string name="share">공유</string>
+    <string name="remove_from_playlist">플레이리스트에서 삭제</string>
+    <string name="remove_from_queue">대기열에서 삭제</string>
+    <string name="add_to_favorites">즐겨찾기에 추가</string>
+    <string name="remove_from_favorites">즐겨찾기에서 삭제</string>
+    <string name="more_options">더보기</string>
+    <string name="back">뒤로</string>
+
+    <!-- 정렬 -->
+    <string name="sort_by">정렬 기준</string>
+    <string name="sort_title">제목</string>
+    <string name="sort_artist">아티스트</string>
+    <string name="sort_album">앨범</string>
+    <string name="sort_duration">재생 시간</string>
+    <string name="sort_date_added">추가된 날짜</string>
+    <string name="sort_name">이름</string>
+    <string name="sort_song_count">곡 수</string>
+    <string name="sort_year">발매 연도</string>
+    <string name="sort_ascending">오름차순</string>
+    <string name="sort_descending">내림차순</string>
+
+    <!-- 검색 -->
+    <string name="search_hint">곡, 앨범, 아티스트…</string>
+    <string name="search_empty_title">검색 결과 없음</string>
+    <string name="search_empty_message">“%1$s”에 대한 결과를 찾지 못했어요</string>
+    <string name="search_prompt">라이브러리를 검색하려면 입력하세요</string>
+
+    <!-- 권한 -->
+    <string name="permission_title">음악 접근 권한</string>
+    <string name="permission_message">Aura가 기기에 저장된 오디오 파일을 읽으려면 권한이 필요해요. 어떤 정보도 휴대폰 밖으로 나가지 않습니다.</string>
+    <string name="permission_grant">권한 허용</string>
+    <string name="permission_denied_message">권한이 거부되었습니다. 시스템 설정에서 허용할 수 있어요.</string>
+    <string name="open_settings">설정 열기</string>
+
+    <!-- 비어 있는 상태 -->
+    <string name="empty_songs_title">아직 음악이 없어요</string>
+    <string name="empty_songs_message">기기에서 오디오 파일을 찾지 못했어요.</string>
+    <string name="empty_albums">앨범 없음</string>
+    <string name="empty_artists">아티스트 없음</string>
+    <string name="empty_folders">폴더 없음</string>
+    <string name="empty_playlists_title">아직 플레이리스트가 없어요</string>
+    <string name="empty_playlists_message">하나 만들어서 좋아하는 곡을 모아 보세요.</string>
+    <string name="empty_playlist_message">이 플레이리스트는 비어 있습니다.</string>
+    <string name="empty_favorites_title">아직 즐겨찾기가 없어요</string>
+    <string name="empty_favorites_message">곡의 하트를 눌러 여기에 저장해 보세요.</string>
+    <string name="empty_queue">대기열이 비어 있습니다</string>
+
+    <!-- 플레이리스트 -->
+    <string name="new_playlist">새 플레이리스트</string>
+    <string name="save_queue_as_playlist">대기열을 플레이리스트로 저장</string>
+    <string name="playlist_name">플레이리스트 이름</string>
+    <string name="rename_playlist">플레이리스트 이름 변경</string>
+    <string name="delete_playlist">플레이리스트 삭제</string>
+    <string name="delete_playlist_message">“%1$s”이(가) 삭제됩니다. 오디오 파일은 그대로 유지돼요.</string>
+    <string name="delete_from_device">휴대폰에서 삭제</string>
+    <string name="delete_song_title">노래를 삭제할까요?</string>
+    <string name="delete_song_message">“%1$s”이(가) 휴대폰에서 영구적으로 삭제됩니다. 되돌릴 수 없어요.</string>
+    <string name="msg_song_deleted">휴대폰에서 노래를 삭제했어요</string>
+    <string name="msg_song_delete_failed">Android에서 해당 노래를 삭제할 수 없었어요</string>
+    <string name="create">만들기</string>
+    <string name="cancel">취소</string>
+    <string name="save">저장</string>
+    <string name="delete">삭제</string>
+    <string name="rename">이름 변경</string>
+    <string name="close">닫기</string>
+
+    <!-- 알림 메시지 -->
+    <string name="msg_added_to_playlist">“%1$s”에 추가했어요</string>
+    <string name="msg_added_to_queue">대기열에 추가했어요</string>
+    <string name="msg_playing_next">다음에 재생됩니다</string>
+    <string name="msg_playlist_created">플레이리스트를 만들었어요</string>
+
+    <!-- 설정 -->
+    <string name="settings_appearance">화면</string>
+    <string name="settings_theme">테마</string>
+    <string name="settings_theme_system">시스템 설정 따르기</string>
+    <string name="settings_theme_light">라이트</string>
+    <string name="settings_theme_dark">다크</string>
+    <string name="settings_dynamic_color">다이내믹 컬러</string>
+    <string name="settings_dynamic_color_desc">배경화면 색상 사용 (Android 12 이상)</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_language_system">시스템 기본값</string>
+    <string name="settings_language_en">영어</string>
+    <string name="settings_language_es">스페인어</string>
+
+    <string name="settings_library">라이브러리</string>
+    <string name="settings_ignore_short">짧은 클립 건너뛰기</string>
+    <string name="settings_ignore_short_desc">30초보다 짧은 오디오 파일 숨기기</string>
+    <string name="settings_rescan">라이브러리 다시 검색</string>
+
+    <string name="settings_playback">재생</string>
+    <string name="settings_equalizer">이퀄라이저</string>
+    <string name="settings_equalizer_desc">시스템 이퀄라이저 열기</string>
+    <string name="settings_equalizer_unavailable">이 기기에서는 이퀄라이저를 사용할 수 없어요</string>
+    <string name="settings_skip_silence">무음 건너뛰기</string>
+    <string name="settings_skip_silence_desc">오디오의 무음 구간을 건너뜁니다</string>
+
+    <!-- 정보 -->
+    <string name="settings_about">정보</string>
+    <string name="settings_version">버전 %1$s</string>
+    <string name="settings_about_desc">광고 없는 로컬 음악 플레이어. 인터넷은 가사를 찾을 때만 사용해요.</string>
+    <string name="about_credit">제작: Camilo Calderón</string>
+    <string name="about_credit_desc">인스타그램에서 팔로우하세요: @jotamilo12</string>
+
+    <!-- 취침 타이머 -->
+    <string name="sleep_timer">취침 타이머</string>
+    <string name="sleep_timer_minutes">%1$d분</string>
+    <string name="sleep_timer_end_of_track">현재 곡이 끝나면</string>
+    <string name="sleep_timer_active">%1$s 후 정지</string>
+    <string name="sleep_timer_cancel">타이머 취소</string>
+
+    <!-- 가사 -->
+    <string name="lyrics">가사</string>
+    <string name="lyrics_searching">가사를 가져오는 중…</string>
+    <string name="lyrics_not_found_title">가사를 찾을 수 없음</string>
+    <string name="lyrics_not_found_message">이 곡의 가사를 찾지 못했어요. 파일의 제목과 아티스트 태그를 확인해 보세요.</string>
+    <string name="lyrics_error_title">연결 오류</string>
+    <string name="lyrics_error_message">가사 서비스에 연결하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.</string>
+    <string name="lyrics_instrumental">연주곡</string>
+
+    <!-- 온라인 앨범 커버 -->
+    <string name="cover_search">앨범 커버 찾기</string>
+    <string name="cover_found">커버를 내려받았어요</string>
+    <string name="cover_not_found">이 앨범의 커버를 찾을 수 없어요</string>
+    <string name="cover_error">커버 서비스에 연결하지 못했어요. 연결 상태를 확인해 주세요.</string>
+
+    <!-- 감상 통계 -->
+    <string name="stats_title">나의 감상 기록</string>
+    <string name="stats_week">주간</string>
+    <string name="stats_month">월간</string>
+    <string name="stats_year">연간</string>
+    <string name="stats_all">전체 기간</string>
+    <string name="stats_plays">재생 횟수</string>
+    <string name="stats_songs">곡</string>
+    <string name="stats_artists">아티스트</string>
+    <string name="stats_minutes">감상한 시간(분)</string>
+    <string name="stats_minutes_value">%d분</string>
+    <string name="stats_top_songs">인기 곡</string>
+    <string name="stats_top_artists">인기 아티스트</string>
+    <string name="stats_top_albums">인기 앨범</string>
+    <string name="stats_number_one">나의 1위 곡</string>
+    <string name="stats_trend">활동</string>
+    <string name="stats_streak">연속 감상일</string>
+    <string name="stats_discoveries">처음 들은 곡</string>
+    <string name="stats_busiest">가장 많이 들은 때는 %1$s, %2$d분이었어요.</string>
+    <string name="stats_change_up">이전 기간보다 %d%% 많아요</string>
+    <string name="stats_change_down">이전 기간보다 %d%% 적어요</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">아직 아무것도 없어요</string>
+    <string name="stats_empty_message">음악을 재생하면 여기에 통계가 표시됩니다.</string>
+
+    <!-- 이퀄라이저 -->
+    <string name="eq_enable">이퀄라이저 사용</string>
+    <string name="eq_enable_desc">앱에서 재생하는 모든 소리에 적용됩니다</string>
+    <string name="eq_custom">사용자 설정</string>
+    <string name="eq_bass_boost">베이스 부스트</string>
+    <string name="eq_open_system">시스템 이퀄라이저 열기</string>
+    <string name="eq_unavailable">이 기기는 이퀄라이저를 제공하지 않습니다.</string>
+    <string name="settings_equalizer_own_desc">프리셋, 밴드, 베이스 부스트</string>
+
+    <!-- 위젯 -->
+    <string name="widget_description">홈 화면에서 음악을 조작하세요</string>
+    <string name="widget_idle">탭하여 열기</string>
+
+    <!-- 테마 색상 -->
+    <string name="settings_accent">테마 색상</string>
+    <string name="settings_accent_desc">앱 전체의 기준이 되는 색상을 고르세요</string>
+    <string name="settings_accent_dynamic_hint">색을 누르면 배경화면 색 대신 고른 색을 씁니다</string>
+
+    <!-- 사운드 모드 -->
+    <string name="sound_mode">사운드 모드</string>
+    <string name="sound_mode_normal">일반</string>
+    <string name="sound_mode_karaoke">노래방</string>
+    <string name="sound_mode_podcast">팟캐스트</string>
+    <string name="sound_mode_normal_desc">녹음된 그대로의 음악입니다.</string>
+    <string name="sound_mode_karaoke_desc">메인 보컬을 없애고 반주를 남깁니다. 결과는 녹음 상태에 따라 다르며, 베이스와 드럼은 유지됩니다.</string>
+    <string name="sound_mode_podcast_desc">목소리를 앞으로 끌어내고 배경음을 낮춰 말소리를 듣기 쉽게 합니다.</string>
+
+    <!-- 벨소리 및 알람 -->
+    <string name="use_as_sound">벨소리 또는 알람으로 사용</string>
+    <string name="use_as_ringtone">벨소리로 설정</string>
+    <string name="use_as_alarm">알람으로 설정</string>
+    <string name="use_as_notification">알림음으로 설정</string>
+    <string name="msg_sound_set">완료! 이제 그 곡이 새 소리예요</string>
+    <string name="msg_sound_failed">Android에서 해당 소리를 변경할 수 없었어요</string>
+    <string name="msg_sound_permission">먼저 Aura가 시스템 설정을 변경하도록 허용해 주세요</string>
+
+    <!-- 추천 믹스 -->
+    <string name="title_mixes">당신을 위한 추천</string>
+    <string name="mix_artist">%s 믹스</string>
+    <string name="mix_decade">%s년대 음악</string>
+    <string name="mix_rediscover">다시 듣기</string>
+    <string name="mix_favorites">즐겨찾기 셔플</string>
+    <string name="mix_fresh">새로 추가된 곡</string>
+    <string name="mix_most_played">반복 재생 중</string>
+    <string name="mix_save">플레이리스트로 저장</string>
+
+    <string name="retry">다시 시도</string>
+    <string name="clear_queue">대기열 비우기</string>
+    <string name="clear_queue_confirm">재생이 중지되고 대기열이 비워집니다. 플레이리스트와 즐겨찾기는 그대로 유지돼요.</string>
+
+    <!-- 트랙 정보 -->
+    <string name="info_title">제목</string>
+    <string name="info_artist">아티스트</string>
+    <string name="info_album">앨범</string>
+    <string name="info_track">트랙</string>
+    <string name="info_year">연도</string>
+    <string name="info_duration">재생 시간</string>
+    <string name="info_format">형식</string>
+    <string name="info_size">크기</string>
+    <string name="info_path">위치</string>
+
+    <!-- 기타 -->
+    <string name="unknown_artist">알 수 없는 아티스트</string>
+    <string name="unknown_album">알 수 없는 앨범</string>
+    <string name="notification_channel_name">재생</string>
+    <string name="album_art">앨범 아트</string>
+    <string name="loading_library">음악을 읽는 중…</string>
+    <string name="quick_shuffle">전체 셔플</string>
+    <string name="quick_favorites">즐겨찾기</string>
+    <string name="quick_folders">폴더</string>
+
+    <plurals name="songs_count">
+        <item quantity="other">%1$d곡</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">앨범 %1$d개</item>
+    </plurals>
+    <string name="playback_error_song">“%1$s”을(를) 재생할 수 없습니다</string>
+    <string name="playback_error_generic">재생 문제</string>
+    <string name="sound_mode_experimental_note">실험적 기능: 켜면 플레이어가 특수 오디오 엔진으로 전환됩니다. 빨간 알림이 나타나거나 소리가 나지 않으면 «일반»으로 되돌리세요. 표준 엔진이 즉시 복구됩니다.</string>
+    <string name="sort_genre">장르</string>
+    <string name="scan_genres">장르 읽는 중…</string>
+    <string name="scan_finishing">라이브러리 정리 중…</string>
+    <string name="scan_counter">%2$s곡 중 %1$s곡</string>
+    <string name="widget_name_bar">플레이어 바</string>
+    <string name="widget_name_mini">앨범 아트</string>
+    <string name="widget_name_large">큰 플레이어</string>
+    <string name="widget_name_shuffle">셔플</string>
+    <string name="widget_desc_mini">한 칸에 커버와 재생, 일시정지</string>
+    <string name="widget_desc_large">큰 커버, 즐겨찾기, 모든 조작</string>
+    <string name="widget_desc_shuffle">한 번 누르면 전체 보관함이 셔플로 재생</string>
+</resources>

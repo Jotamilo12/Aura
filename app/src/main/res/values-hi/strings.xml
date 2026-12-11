@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_songs">गाने</string>
+    <string name="nav_albums">एल्बम</string>
+    <string name="nav_artists">कलाकार</string>
+    <string name="nav_playlists">प्लेलिस्ट</string>
+
+    <!-- Titles -->
+    <string name="title_folders">फ़ोल्डर</string>
+    <string name="title_search">खोज</string>
+    <string name="title_settings">सेटिंग</string>
+    <string name="title_queue">चल रही कतार</string>
+    <string name="title_favorites">पसंदीदा</string>
+    <string name="title_recently_played">हाल में चलाए गए</string>
+    <string name="title_most_played">सबसे ज़्यादा चलाए गए</string>
+    <string name="title_recently_added">हाल में जोड़े गए</string>
+    <string name="title_now_playing">अभी चल रहा है</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">सुप्रभात</string>
+    <string name="greeting_afternoon">शुभ दोपहर</string>
+    <string name="greeting_evening">शुभ संध्या</string>
+    <string name="greeting_subtitle">आज क्या सुनने का मन है?</string>
+
+    <!-- Playback -->
+    <string name="play">चलाएँ</string>
+    <string name="pause">रोकें</string>
+    <string name="next">अगला</string>
+    <string name="previous">पिछला</string>
+    <string name="play_all">सभी चलाएँ</string>
+    <string name="shuffle_all">सभी शफ़ल करें</string>
+    <string name="repeat_off">दोहराना बंद</string>
+    <string name="repeat_all">सभी दोहराएँ</string>
+    <string name="repeat_one">एक ही दोहराएँ</string>
+    <string name="shuffle_on">शफ़ल चालू</string>
+    <string name="shuffle_off">शफ़ल बंद</string>
+    <string name="playback_speed">प्लेबैक स्पीड</string>
+    <string name="speed_value">%1$sx</string>
+    <string name="speed_normal">सामान्य गति</string>
+    <string name="speed_changed">कस्टम गति</string>
+    <string name="speed_slower">धीमा</string>
+    <string name="speed_faster">तेज़</string>
+    <string name="speed_reset">सामान्य पर लौटें</string>
+    <string name="seek_forward_5">5 सेकंड आगे</string>
+    <string name="seek_back_5">5 सेकंड पीछे</string>
+
+    <!-- Song actions -->
+    <string name="play_next">अगला चलाएँ</string>
+    <string name="add_to_queue">कतार में जोड़ें</string>
+    <string name="add_to_playlist">प्लेलिस्ट में जोड़ें</string>
+    <string name="go_to_album">एल्बम पर जाएँ</string>
+    <string name="go_to_artist">कलाकार पर जाएँ</string>
+    <string name="song_info">ट्रैक की जानकारी</string>
+    <string name="share">शेयर करें</string>
+    <string name="remove_from_playlist">प्लेलिस्ट से हटाएँ</string>
+    <string name="remove_from_queue">कतार से हटाएँ</string>
+    <string name="add_to_favorites">पसंदीदा में जोड़ें</string>
+    <string name="remove_from_favorites">पसंदीदा से हटाएँ</string>
+    <string name="more_options">और विकल्प</string>
+    <string name="back">वापस</string>
+
+    <!-- Sorting -->
+    <string name="sort_by">इसके अनुसार क्रमबद्ध करें</string>
+    <string name="sort_title">शीर्षक</string>
+    <string name="sort_artist">कलाकार</string>
+    <string name="sort_album">एल्बम</string>
+    <string name="sort_duration">अवधि</string>
+    <string name="sort_date_added">जोड़ने की तारीख</string>
+    <string name="sort_name">नाम</string>
+    <string name="sort_song_count">गानों की संख्या</string>
+    <string name="sort_year">वर्ष</string>
+    <string name="sort_ascending">आरोही</string>
+    <string name="sort_descending">अवरोही</string>
+
+    <!-- Search -->
+    <string name="search_hint">गाने, एल्बम, कलाकार…</string>
+    <string name="search_empty_title">कोई नतीजा नहीं</string>
+    <string name="search_empty_message">हमें “%1$s” के लिए कुछ नहीं मिला</string>
+    <string name="search_prompt">अपनी लाइब्रेरी खोजने के लिए टाइप करें</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">अपने संगीत तक पहुँच</string>
+    <string name="permission_message">Aura को आपके डिवाइस में सहेजी गई ऑडियो फ़ाइलें पढ़ने की अनुमति चाहिए। कुछ भी आपके फ़ोन से बाहर नहीं जाता।</string>
+    <string name="permission_grant">अनुमति दें</string>
+    <string name="permission_denied_message">अनुमति अस्वीकार कर दी गई। आप इसे सिस्टम सेटिंग से चालू कर सकते हैं।</string>
+    <string name="open_settings">सेटिंग खोलें</string>
+
+    <!-- Empty states -->
+    <string name="empty_songs_title">अभी कोई संगीत नहीं</string>
+    <string name="empty_songs_message">आपके डिवाइस पर कोई ऑडियो फ़ाइल नहीं मिली।</string>
+    <string name="empty_albums">कोई एल्बम नहीं</string>
+    <string name="empty_artists">कोई कलाकार नहीं</string>
+    <string name="empty_folders">कोई फ़ोल्डर नहीं</string>
+    <string name="empty_playlists_title">अभी कोई प्लेलिस्ट नहीं</string>
+    <string name="empty_playlists_message">एक बनाएँ और अपने पसंदीदा ट्रैक एक जगह इकट्ठा करें।</string>
+    <string name="empty_playlist_message">यह प्लेलिस्ट खाली है।</string>
+    <string name="empty_favorites_title">अभी कोई पसंदीदा नहीं</string>
+    <string name="empty_favorites_message">किसी भी ट्रैक पर दिल दबाएँ और वह यहाँ सेव हो जाएगा।</string>
+    <string name="empty_queue">कतार खाली है</string>
+
+    <!-- Playlists -->
+    <string name="new_playlist">नई प्लेलिस्ट</string>
+    <string name="save_queue_as_playlist">कतार को प्लेलिस्ट के रूप में सेव करें</string>
+    <string name="playlist_name">प्लेलिस्ट का नाम</string>
+    <string name="rename_playlist">प्लेलिस्ट का नाम बदलें</string>
+    <string name="delete_playlist">प्लेलिस्ट हटाएँ</string>
+    <string name="delete_playlist_message">“%1$s” हटा दी जाएगी। आपकी ऑडियो फ़ाइलें जस की तस रहेंगी।</string>
+    <string name="delete_from_device">फ़ोन से हटाएँ</string>
+    <string name="delete_song_title">गाना हटाएँ?</string>
+    <string name="delete_song_message">“%1$s” आपके फ़ोन से हमेशा के लिए हट जाएगा। इसे पलटा नहीं जा सकता।</string>
+    <string name="msg_song_deleted">गाना फ़ोन से हटा दिया गया</string>
+    <string name="msg_song_delete_failed">Android ने वह गाना हटाने नहीं दिया</string>
+    <string name="create">बनाएँ</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सेव करें</string>
+    <string name="delete">हटाएँ</string>
+    <string name="rename">नाम बदलें</string>
+    <string name="close">बंद करें</string>
+
+    <!-- Toasts / snackbars -->
+    <string name="msg_added_to_playlist">“%1$s” में जोड़ा गया</string>
+    <string name="msg_added_to_queue">कतार में जोड़ा गया</string>
+    <string name="msg_playing_next">यह अगला चलेगा</string>
+    <string name="msg_playlist_created">प्लेलिस्ट बन गई</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">दिखावट</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_system">सिस्टम के अनुसार</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_dynamic_color">डायनामिक कलर</string>
+    <string name="settings_dynamic_color_desc">अपने वॉलपेपर के रंग इस्तेमाल करें (Android 12+)</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="settings_language_en">अंग्रेज़ी</string>
+    <string name="settings_language_es">स्पेनिश</string>
+
+    <string name="settings_library">लाइब्रेरी</string>
+    <string name="settings_ignore_short">छोटी क्लिप छोड़ें</string>
+    <string name="settings_ignore_short_desc">30 सेकंड से छोटी ऑडियो फ़ाइलें छिपाएँ</string>
+    <string name="settings_rescan">लाइब्रेरी दोबारा स्कैन करें</string>
+
+    <string name="settings_playback">प्लेबैक</string>
+    <string name="settings_equalizer">इक्वलाइज़र</string>
+    <string name="settings_equalizer_desc">सिस्टम इक्वलाइज़र खोलें</string>
+    <string name="settings_equalizer_unavailable">इस डिवाइस पर कोई इक्वलाइज़र उपलब्ध नहीं है</string>
+    <string name="settings_skip_silence">साइलेंस छोड़ें</string>
+    <string name="settings_skip_silence_desc">ऑडियो के खामोश हिस्सों को छोड़ दें</string>
+
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="settings_version">संस्करण %1$s</string>
+    <string name="settings_about_desc">लोकल म्यूज़िक प्लेयर, कोई विज्ञापन नहीं। इंटरनेट सिर्फ़ लिरिक्स ढूँढ़ते समय इस्तेमाल होता है।</string>
+    <string name="about_credit">Camilo Calderón द्वारा बनाया गया</string>
+    <string name="about_credit_desc">Instagram पर मुझे फ़ॉलो करें: @jotamilo12</string>
+
+    <!-- Sleep timer -->
+    <string name="sleep_timer">स्लीप टाइमर</string>
+    <string name="sleep_timer_minutes">%1$d मिनट</string>
+    <string name="sleep_timer_end_of_track">मौजूदा ट्रैक के अंत में</string>
+    <string name="sleep_timer_active">%1$s में बंद होगा</string>
+    <string name="sleep_timer_cancel">टाइमर रद्द करें</string>
+
+    <!-- Lyrics -->
+    <string name="lyrics">लिरिक्स</string>
+    <string name="lyrics_searching">लिरिक्स लाए जा रहे हैं…</string>
+    <string name="lyrics_not_found_title">लिरिक्स नहीं मिले</string>
+    <string name="lyrics_not_found_message">इस ट्रैक के लिरिक्स नहीं मिल सके। फ़ाइल के शीर्षक और कलाकार टैग जाँचें।</string>
+    <string name="lyrics_error_title">कनेक्शन में गड़बड़ी</string>
+    <string name="lyrics_error_message">लिरिक्स सेवा से कनेक्ट नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।</string>
+    <string name="lyrics_instrumental">इंस्ट्रुमेंटल ट्रैक</string>
+
+    <!-- Online cover art -->
+    <string name="cover_search">एल्बम कवर ढूँढ़ें</string>
+    <string name="cover_found">कवर डाउनलोड हो गया</string>
+    <string name="cover_not_found">इस एल्बम के लिए कोई कवर नहीं मिला</string>
+    <string name="cover_error">कवर सेवा से कनेक्ट नहीं हो सका। अपना कनेक्शन जाँचें।</string>
+
+    <!-- Listening stats -->
+    <string name="stats_title">सुनने के आँकड़े</string>
+    <string name="stats_week">सप्ताह</string>
+    <string name="stats_month">महीना</string>
+    <string name="stats_year">साल</string>
+    <string name="stats_all">पूरा समय</string>
+    <string name="stats_plays">कुल प्ले</string>
+    <string name="stats_songs">गाने</string>
+    <string name="stats_artists">कलाकार</string>
+    <string name="stats_minutes">सुने गए मिनट</string>
+    <string name="stats_minutes_value">%d मिनट</string>
+    <string name="stats_top_songs">टॉप गाने</string>
+    <string name="stats_top_artists">टॉप कलाकार</string>
+    <string name="stats_top_albums">टॉप एल्बम</string>
+    <string name="stats_number_one">आपका नंबर वन</string>
+    <string name="stats_trend">गतिविधि</string>
+    <string name="stats_streak">लगातार दिन</string>
+    <string name="stats_discoveries">आपके लिए नए</string>
+    <string name="stats_busiest">आपका सबसे बड़ा दौर रहा %1$s — %2$d मिनट।</string>
+    <string name="stats_change_up">पिछली अवधि से %d%% ज़्यादा</string>
+    <string name="stats_change_down">पिछली अवधि से %d%% कम</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">अभी यहाँ कुछ नहीं है</string>
+    <string name="stats_empty_message">कुछ संगीत चलाएँ, आपके आँकड़े यहाँ दिखने लगेंगे।</string>
+
+    <!-- Equalizer -->
+    <string name="eq_enable">इक्वलाइज़र चालू करें</string>
+    <string name="eq_enable_desc">ऐप में चलने वाली हर चीज़ पर लागू होता है</string>
+    <string name="eq_custom">कस्टम</string>
+    <string name="eq_bass_boost">बेस बूस्ट</string>
+    <string name="eq_open_system">सिस्टम इक्वलाइज़र खोलें</string>
+    <string name="eq_unavailable">यह डिवाइस इक्वलाइज़र उपलब्ध नहीं कराता।</string>
+    <string name="settings_equalizer_own_desc">प्रीसेट, बैंड और बेस बूस्ट</string>
+
+    <!-- Widget -->
+    <string name="widget_description">होम स्क्रीन से अपना संगीत नियंत्रित करें</string>
+    <string name="widget_idle">खोलने के लिए टैप करें</string>
+
+    <!-- Theme colors -->
+    <string name="settings_accent">थीम का रंग</string>
+    <string name="settings_accent_desc">वह रंग चुनें जिस पर पूरा ऐप आधारित हो</string>
+    <string name="settings_accent_dynamic_hint">वॉलपेपर के बजाय अपना रंग चुनने के लिए किसी रंग पर टैप करें</string>
+
+    <!-- Sound modes -->
+    <string name="sound_mode">साउंड मोड</string>
+    <string name="sound_mode_normal">सामान्य</string>
+    <string name="sound_mode_karaoke">कराओके</string>
+    <string name="sound_mode_podcast">पॉडकास्ट</string>
+    <string name="sound_mode_normal_desc">संगीत ठीक वैसा ही जैसा रिकॉर्ड किया गया था।</string>
+    <string name="sound_mode_karaoke_desc">मुख्य आवाज़ हटाकर सिर्फ़ संगीत रखता है। नतीजा रिकॉर्डिंग पर निर्भर करता है; बेस और ड्रम बने रहते हैं।</string>
+    <string name="sound_mode_podcast_desc">आवाज़ को आगे लाता है और बैकग्राउंड कम करता है, जिससे बातचीत आसानी से समझ आती है।</string>
+
+    <!-- Ringtone and alarm -->
+    <string name="use_as_sound">रिंगटोन या अलार्म के रूप में इस्तेमाल करें</string>
+    <string name="use_as_ringtone">रिंगटोन के रूप में सेट करें</string>
+    <string name="use_as_alarm">अलार्म के रूप में सेट करें</string>
+    <string name="use_as_notification">नोटिफ़िकेशन ध्वनि के रूप में सेट करें</string>
+    <string name="msg_sound_set">हो गया, अब वह गाना आपकी नई ध्वनि है</string>
+    <string name="msg_sound_failed">Android ने वह ध्वनि बदलने नहीं दी</string>
+    <string name="msg_sound_permission">पहले Aura को सिस्टम सेटिंग बदलने की अनुमति दें</string>
+
+    <!-- Suggested mixes -->
+    <string name="title_mixes">आपके लिए बनाया गया</string>
+    <string name="mix_artist">%s मिक्स</string>
+    <string name="mix_decade">%s का दशक</string>
+    <string name="mix_rediscover">फिर से खोजें</string>
+    <string name="mix_favorites">पसंदीदा शफ़ल</string>
+    <string name="mix_fresh">नए जुड़े गाने</string>
+    <string name="mix_most_played">बार-बार सुने गए</string>
+    <string name="mix_save">प्लेलिस्ट के रूप में सेव करें</string>
+
+    <string name="retry">फिर कोशिश करें</string>
+    <string name="clear_queue">कतार खाली करें</string>
+    <string name="clear_queue_confirm">इससे प्लेबैक रुक जाएगा और कतार खाली हो जाएगी। आपकी प्लेलिस्ट और पसंदीदा जस के तस रहेंगे।</string>
+
+    <!-- Track info -->
+    <string name="info_title">शीर्षक</string>
+    <string name="info_artist">कलाकार</string>
+    <string name="info_album">एल्बम</string>
+    <string name="info_track">ट्रैक</string>
+    <string name="info_year">वर्ष</string>
+    <string name="info_duration">अवधि</string>
+    <string name="info_format">फ़ॉर्मैट</string>
+    <string name="info_size">आकार</string>
+    <string name="info_path">जगह</string>
+
+    <!-- Misc -->
+    <string name="unknown_artist">अज्ञात कलाकार</string>
+    <string name="unknown_album">अज्ञात एल्बम</string>
+    <string name="notification_channel_name">प्लेबैक</string>
+    <string name="album_art">एल्बम आर्ट</string>
+    <string name="loading_library">आपका संगीत पढ़ा जा रहा है…</string>
+    <string name="quick_shuffle">सब कुछ शफ़ल करें</string>
+    <string name="quick_favorites">पसंदीदा</string>
+    <string name="quick_folders">फ़ोल्डर</string>
+
+    <plurals name="songs_count">
+        <item quantity="one">%1$d गाना</item>
+        <item quantity="other">%1$d गाने</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="one">%1$d एल्बम</item>
+        <item quantity="other">%1$d एल्बम</item>
+    </plurals>
+    <string name="playback_error_song">«%1$s» चलाया नहीं जा सका</string>
+    <string name="playback_error_generic">प्लेबैक में समस्या</string>
+    <string name="sound_mode_experimental_note">प्रायोगिक: इसे चालू करने पर प्लेयर एक विशेष ऑडियो इंजन पर चला जाता है। लाल चेतावनी दिखे या आवाज़ बंद हो जाए तो «सामान्य» पर लौटें; मानक इंजन तुरंत वापस आ जाएगा।</string>
+    <string name="sort_genre">शैली</string>
+    <string name="scan_genres">शैलियाँ पढ़ी जा रही हैं…</string>
+    <string name="scan_finishing">लाइब्रेरी क्रमबद्ध की जा रही है…</string>
+    <string name="scan_counter">%2$s में से %1$s गाने</string>
+    <string name="widget_name_bar">प्लेयर बार</string>
+    <string name="widget_name_mini">एल्बम कवर</string>
+    <string name="widget_name_large">बड़ा प्लेयर</string>
+    <string name="widget_name_shuffle">शफ़ल</string>
+    <string name="widget_desc_mini">एक खाने में कवर, प्ले और पॉज़</string>
+    <string name="widget_desc_large">बड़ा कवर, पसंदीदा और सभी नियंत्रण</string>
+    <string name="widget_desc_shuffle">एक टैप और पूरी लाइब्रेरी शफ़ल होकर बजेगी</string>
+</resources>

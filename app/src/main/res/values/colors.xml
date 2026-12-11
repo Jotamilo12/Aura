@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#FFF7F4FB</color>
+
+    <!-- Widget de pantalla de inicio (RemoteViews no usa el tema Compose) -->
+    <color name="widget_background">#F2FFFFFF</color>
+    <color name="widget_text">#FF1C1B22</color>
+    <color name="widget_text_secondary">#993C3A44</color>
+    <color name="widget_accent">#FF6A44E8</color>
+    <color name="widget_scrim">#8C000000</color>
+</resources>

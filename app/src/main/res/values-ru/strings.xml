@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- Навигация -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_songs">Треки</string>
+    <string name="nav_albums">Альбомы</string>
+    <string name="nav_artists">Исполнители</string>
+    <string name="nav_playlists">Плейлисты</string>
+
+    <!-- Заголовки -->
+    <string name="title_folders">Папки</string>
+    <string name="title_search">Поиск</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_queue">Очередь воспроизведения</string>
+    <string name="title_favorites">Избранное</string>
+    <string name="title_recently_played">Недавно прослушанное</string>
+    <string name="title_most_played">Самое прослушиваемое</string>
+    <string name="title_recently_added">Недавно добавленное</string>
+    <string name="title_now_playing">Сейчас играет</string>
+
+    <!-- Приветствия -->
+    <string name="greeting_morning">Доброе утро</string>
+    <string name="greeting_afternoon">Добрый день</string>
+    <string name="greeting_evening">Добрый вечер</string>
+    <string name="greeting_subtitle">Что хотите послушать?</string>
+
+    <!-- Воспроизведение -->
+    <string name="play">Воспроизвести</string>
+    <string name="pause">Пауза</string>
+    <string name="next">Следующий</string>
+    <string name="previous">Предыдущий</string>
+    <string name="play_all">Воспроизвести всё</string>
+    <string name="shuffle_all">Перемешать всё</string>
+    <string name="repeat_off">Повтор выключен</string>
+    <string name="repeat_all">Повторять всё</string>
+    <string name="repeat_one">Повторять один трек</string>
+    <string name="shuffle_on">Перемешивание включено</string>
+    <string name="shuffle_off">Перемешивание выключено</string>
+    <string name="playback_speed">Скорость воспроизведения</string>
+    <string name="speed_value">%1$sx</string>
+    <string name="speed_normal">Обычная скорость</string>
+    <string name="speed_changed">Своя скорость</string>
+    <string name="speed_slower">Медленнее</string>
+    <string name="speed_faster">Быстрее</string>
+    <string name="speed_reset">Вернуть обычную</string>
+    <string name="seek_forward_5">Вперёд на 5 секунд</string>
+    <string name="seek_back_5">Назад на 5 секунд</string>
+
+    <!-- Действия с треком -->
+    <string name="play_next">Воспроизвести следующим</string>
+    <string name="add_to_queue">Добавить в очередь</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="go_to_album">Перейти к альбому</string>
+    <string name="go_to_artist">Перейти к исполнителю</string>
+    <string name="song_info">Сведения о треке</string>
+    <string name="share">Поделиться</string>
+    <string name="remove_from_playlist">Убрать из плейлиста</string>
+    <string name="remove_from_queue">Убрать из очереди</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="remove_from_favorites">Убрать из избранного</string>
+    <string name="more_options">Ещё</string>
+    <string name="back">Назад</string>
+
+    <!-- Сортировка -->
+    <string name="sort_by">Сортировка</string>
+    <string name="sort_title">Название</string>
+    <string name="sort_artist">Исполнитель</string>
+    <string name="sort_album">Альбом</string>
+    <string name="sort_duration">Длительность</string>
+    <string name="sort_date_added">Дата добавления</string>
+    <string name="sort_name">Имя</string>
+    <string name="sort_song_count">Количество треков</string>
+    <string name="sort_year">Год</string>
+    <string name="sort_ascending">По возрастанию</string>
+    <string name="sort_descending">По убыванию</string>
+
+    <!-- Поиск -->
+    <string name="search_hint">Треки, альбомы, исполнители…</string>
+    <string name="search_empty_title">Ничего не найдено</string>
+    <string name="search_empty_message">По запросу «%1$s» ничего не нашлось</string>
+    <string name="search_prompt">Введите запрос, чтобы найти что-то в библиотеке</string>
+
+    <!-- Разрешения -->
+    <string name="permission_title">Доступ к вашей музыке</string>
+    <string name="permission_message">Aura нужно разрешение на чтение аудиофайлов, которые хранятся на устройстве. Ничего никогда не покидает ваш телефон.</string>
+    <string name="permission_grant">Предоставить разрешение</string>
+    <string name="permission_denied_message">Доступ запрещён. Его можно включить в настройках системы.</string>
+    <string name="open_settings">Открыть настройки</string>
+
+    <!-- Пустые состояния -->
+    <string name="empty_songs_title">Музыки пока нет</string>
+    <string name="empty_songs_message">На вашем устройстве не найдено ни одного аудиофайла.</string>
+    <string name="empty_albums">Нет альбомов</string>
+    <string name="empty_artists">Нет исполнителей</string>
+    <string name="empty_folders">Нет папок</string>
+    <string name="empty_playlists_title">Плейлистов пока нет</string>
+    <string name="empty_playlists_message">Создайте плейлист и соберите в нём любимые треки.</string>
+    <string name="empty_playlist_message">Этот плейлист пуст.</string>
+    <string name="empty_favorites_title">В избранном пока пусто</string>
+    <string name="empty_favorites_message">Нажмите на сердечко у любого трека, чтобы сохранить его здесь.</string>
+    <string name="empty_queue">Очередь пуста</string>
+
+    <!-- Плейлисты -->
+    <string name="new_playlist">Новый плейлист</string>
+    <string name="save_queue_as_playlist">Сохранить очередь как плейлист</string>
+    <string name="playlist_name">Название плейлиста</string>
+    <string name="rename_playlist">Переименовать плейлист</string>
+    <string name="delete_playlist">Удалить плейлист</string>
+    <string name="delete_playlist_message">Плейлист «%1$s» будет удалён. Аудиофайлы останутся на месте.</string>
+    <string name="delete_from_device">Удалить с телефона</string>
+    <string name="delete_song_title">Удалить трек?</string>
+    <string name="delete_song_message">«%1$s» будет навсегда удалён с телефона. Это нельзя отменить.</string>
+    <string name="msg_song_deleted">Трек удалён с телефона</string>
+    <string name="msg_song_delete_failed">Android не дал удалить этот трек</string>
+    <string name="create">Создать</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="rename">Переименовать</string>
+    <string name="close">Закрыть</string>
+
+    <!-- Уведомления -->
+    <string name="msg_added_to_playlist">Добавлено в «%1$s»</string>
+    <string name="msg_added_to_queue">Добавлено в очередь</string>
+    <string name="msg_playing_next">Прозвучит следующим</string>
+    <string name="msg_playlist_created">Плейлист создан</string>
+
+    <!-- Настройки -->
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Как в системе</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_dynamic_color">Динамические цвета</string>
+    <string name="settings_dynamic_color_desc">Использовать цвета обоев (Android 12+)</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_system">Язык системы</string>
+    <string name="settings_language_en">Английский</string>
+    <string name="settings_language_es">Испанский</string>
+
+    <string name="settings_library">Библиотека</string>
+    <string name="settings_ignore_short">Пропускать короткие записи</string>
+    <string name="settings_ignore_short_desc">Скрывать аудиофайлы короче 30 секунд</string>
+    <string name="settings_rescan">Пересканировать библиотеку</string>
+
+    <string name="settings_playback">Воспроизведение</string>
+    <string name="settings_equalizer">Эквалайзер</string>
+    <string name="settings_equalizer_desc">Открыть системный эквалайзер</string>
+    <string name="settings_equalizer_unavailable">На этом устройстве нет эквалайзера</string>
+    <string name="settings_skip_silence">Пропускать тишину</string>
+    <string name="settings_skip_silence_desc">Перескакивать через тихие фрагменты записи</string>
+
+    <string name="settings_about">О приложении</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_about_desc">Локальный музыкальный плеер без рекламы. Интернет используется только при поиске текстов песен.</string>
+    <string name="about_credit">Автор — Camilo Calderón</string>
+    <string name="about_credit_desc">Подписывайтесь в Instagram: @jotamilo12</string>
+
+    <!-- Таймер сна -->
+    <string name="sleep_timer">Таймер сна</string>
+    <string name="sleep_timer_minutes">%1$d мин</string>
+    <string name="sleep_timer_end_of_track">В конце текущего трека</string>
+    <string name="sleep_timer_active">Остановится через %1$s</string>
+    <string name="sleep_timer_cancel">Отменить таймер</string>
+
+    <!-- Тексты песен -->
+    <string name="lyrics">Текст песни</string>
+    <string name="lyrics_searching">Загружаем текст…</string>
+    <string name="lyrics_not_found_title">Текст не найден</string>
+    <string name="lyrics_not_found_message">Не удалось найти текст этого трека. Проверьте теги названия и исполнителя в файле.</string>
+    <string name="lyrics_error_title">Ошибка соединения</string>
+    <string name="lyrics_error_message">Не удалось связаться с сервисом текстов. Проверьте интернет-соединение и попробуйте снова.</string>
+    <string name="lyrics_instrumental">Инструментальный трек</string>
+
+    <!-- Обложки из сети -->
+    <string name="cover_search">Найти обложку альбома</string>
+    <string name="cover_found">Обложка загружена</string>
+    <string name="cover_not_found">Обложка для этого альбома не найдена</string>
+    <string name="cover_error">Не удалось связаться с сервисом обложек. Проверьте соединение.</string>
+
+    <!-- Статистика прослушивания -->
+    <string name="stats_title">Ваша статистика</string>
+    <string name="stats_week">Неделя</string>
+    <string name="stats_month">Месяц</string>
+    <string name="stats_year">Год</string>
+    <string name="stats_all">За всё время</string>
+    <string name="stats_plays">Прослушивания</string>
+    <string name="stats_songs">Треки</string>
+    <string name="stats_artists">Исполнители</string>
+    <string name="stats_minutes">Минут прослушано</string>
+    <string name="stats_minutes_value">%d мин</string>
+    <string name="stats_top_songs">Топ треков</string>
+    <string name="stats_top_artists">Топ исполнителей</string>
+    <string name="stats_top_albums">Топ альбомов</string>
+    <string name="stats_number_one">Ваш номер один</string>
+    <string name="stats_trend">Активность</string>
+    <string name="stats_streak">Дней подряд</string>
+    <string name="stats_discoveries">Новое для вас</string>
+    <string name="stats_busiest">Больше всего вы слушали %1$s — %2$d мин.</string>
+    <string name="stats_change_up">На %d%% больше, чем в прошлом периоде</string>
+    <string name="stats_change_down">На %d%% меньше, чем в прошлом периоде</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">Здесь пока пусто</string>
+    <string name="stats_empty_message">Включите музыку, и здесь появится ваша статистика.</string>
+
+    <!-- Эквалайзер -->
+    <string name="eq_enable">Включить эквалайзер</string>
+    <string name="eq_enable_desc">Действует на всё, что играет в приложении</string>
+    <string name="eq_custom">Свой</string>
+    <string name="eq_bass_boost">Усиление басов</string>
+    <string name="eq_open_system">Открыть системный эквалайзер</string>
+    <string name="eq_unavailable">На этом устройстве эквалайзер недоступен.</string>
+    <string name="settings_equalizer_own_desc">Пресеты, полосы и усиление басов</string>
+
+    <!-- Виджет -->
+    <string name="widget_description">Управляйте музыкой с главного экрана</string>
+    <string name="widget_idle">Нажмите, чтобы открыть</string>
+
+    <!-- Цвета темы -->
+    <string name="settings_accent">Цвет темы</string>
+    <string name="settings_accent_desc">Выберите цвет, вокруг которого строится всё приложение</string>
+    <string name="settings_accent_dynamic_hint">Нажмите цвет, чтобы взять свой вместо цвета обоев</string>
+
+    <!-- Режимы звука -->
+    <string name="sound_mode">Режим звука</string>
+    <string name="sound_mode_normal">Обычный</string>
+    <string name="sound_mode_karaoke">Караоке</string>
+    <string name="sound_mode_podcast">Подкаст</string>
+    <string name="sound_mode_normal_desc">Музыка ровно такая, какой её записали.</string>
+    <string name="sound_mode_karaoke_desc">Убирает основной вокал и оставляет музыку. Результат зависит от записи; бас и ударные сохраняются.</string>
+    <string name="sound_mode_podcast_desc">Выводит голос вперёд и приглушает фон, чтобы речь было легче разобрать.</string>
+
+    <!-- Рингтон и будильник -->
+    <string name="use_as_sound">Использовать как рингтон или будильник</string>
+    <string name="use_as_ringtone">Поставить на звонок</string>
+    <string name="use_as_alarm">Поставить на будильник</string>
+    <string name="use_as_notification">Поставить на уведомления</string>
+    <string name="msg_sound_set">Готово, теперь этот трек — ваш новый звук</string>
+    <string name="msg_sound_failed">Android не дал изменить этот звук</string>
+    <string name="msg_sound_permission">Сначала разрешите Aura менять системные настройки</string>
+
+    <!-- Рекомендованные миксы -->
+    <string name="title_mixes">Для вас</string>
+    <string name="mix_artist">Микс: %s</string>
+    <string name="mix_decade">%s-е</string>
+    <string name="mix_rediscover">Вспомнить заново</string>
+    <string name="mix_favorites">Избранное вперемешку</string>
+    <string name="mix_fresh">Новое в библиотеке</string>
+    <string name="mix_most_played">На повторе</string>
+    <string name="mix_save">Сохранить как плейлист</string>
+
+    <string name="retry">Повторить</string>
+    <string name="clear_queue">Очистить очередь</string>
+    <string name="clear_queue_confirm">Воспроизведение остановится, а очередь опустеет. Плейлисты и избранное останутся без изменений.</string>
+
+    <!-- Сведения о треке -->
+    <string name="info_title">Название</string>
+    <string name="info_artist">Исполнитель</string>
+    <string name="info_album">Альбом</string>
+    <string name="info_track">Трек</string>
+    <string name="info_year">Год</string>
+    <string name="info_duration">Длительность</string>
+    <string name="info_format">Формат</string>
+    <string name="info_size">Размер</string>
+    <string name="info_path">Расположение</string>
+
+    <!-- Разное -->
+    <string name="unknown_artist">Неизвестный исполнитель</string>
+    <string name="unknown_album">Неизвестный альбом</string>
+    <string name="notification_channel_name">Воспроизведение</string>
+    <string name="album_art">Обложка альбома</string>
+    <string name="loading_library">Читаем вашу музыку…</string>
+    <string name="quick_shuffle">Перемешать всё</string>
+    <string name="quick_favorites">Избранное</string>
+    <string name="quick_folders">Папки</string>
+
+    <plurals name="songs_count">
+        <item quantity="one">%1$d трек</item>
+        <item quantity="few">%1$d трека</item>
+        <item quantity="many">%1$d треков</item>
+        <item quantity="other">%1$d трека</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="one">%1$d альбом</item>
+        <item quantity="few">%1$d альбома</item>
+        <item quantity="many">%1$d альбомов</item>
+        <item quantity="other">%1$d альбома</item>
+    </plurals>
+    <string name="playback_error_song">Не удалось воспроизвести «%1$s»</string>
+    <string name="playback_error_generic">Проблема с воспроизведением</string>
+    <string name="sound_mode_experimental_note">Экспериментально: при включении плеер переходит на особый аудиодвижок. Если появится красное уведомление или пропадёт звук, вернитесь в «Обычный» — стандартный движок вернётся мгновенно.</string>
+    <string name="sort_genre">Жанр</string>
+    <string name="scan_genres">Чтение жанров…</string>
+    <string name="scan_finishing">Сортировка библиотеки…</string>
+    <string name="scan_counter">%1$s из %2$s треков</string>
+    <string name="widget_name_bar">Панель плеера</string>
+    <string name="widget_name_mini">Обложка</string>
+    <string name="widget_name_large">Большой плеер</string>
+    <string name="widget_name_shuffle">Случайно</string>
+    <string name="widget_desc_mini">Обложка с воспроизведением и паузой в одной клетке</string>
+    <string name="widget_desc_large">Большая обложка, избранное и все кнопки</string>
+    <string name="widget_desc_shuffle">Одно касание и вся фонотека играет вперемешку</string>
+</resources>

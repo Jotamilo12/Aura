@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- Navigasi -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_songs">Lagu</string>
+    <string name="nav_albums">Album</string>
+    <string name="nav_artists">Artis</string>
+    <string name="nav_playlists">Playlist</string>
+
+    <!-- Judul -->
+    <string name="title_folders">Folder</string>
+    <string name="title_search">Cari</string>
+    <string name="title_settings">Setelan</string>
+    <string name="title_queue">Antrean putar</string>
+    <string name="title_favorites">Favorit</string>
+    <string name="title_recently_played">Baru diputar</string>
+    <string name="title_most_played">Paling sering diputar</string>
+    <string name="title_recently_added">Baru ditambahkan</string>
+    <string name="title_now_playing">Sedang diputar</string>
+
+    <!-- Sapaan -->
+    <string name="greeting_morning">Selamat pagi</string>
+    <string name="greeting_afternoon">Selamat siang</string>
+    <string name="greeting_evening">Selamat malam</string>
+    <string name="greeting_subtitle">Mau dengar apa hari ini?</string>
+
+    <!-- Pemutaran -->
+    <string name="play">Putar</string>
+    <string name="pause">Jeda</string>
+    <string name="next">Berikutnya</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="play_all">Putar semua</string>
+    <string name="shuffle_all">Acak semua</string>
+    <string name="repeat_off">Ulangi nonaktif</string>
+    <string name="repeat_all">Ulangi semua</string>
+    <string name="repeat_one">Ulangi satu lagu</string>
+    <string name="shuffle_on">Acak aktif</string>
+    <string name="shuffle_off">Acak nonaktif</string>
+    <string name="playback_speed">Kecepatan pemutaran</string>
+    <string name="speed_value">%1$sx</string>
+    <string name="speed_normal">Kecepatan normal</string>
+    <string name="speed_changed">Kecepatan khusus</string>
+    <string name="speed_slower">Lebih lambat</string>
+    <string name="speed_faster">Lebih cepat</string>
+    <string name="speed_reset">Kembali ke normal</string>
+    <string name="seek_forward_5">Maju 5 detik</string>
+    <string name="seek_back_5">Mundur 5 detik</string>
+
+    <!-- Tindakan pada lagu -->
+    <string name="play_next">Putar berikutnya</string>
+    <string name="add_to_queue">Tambahkan ke antrean</string>
+    <string name="add_to_playlist">Tambahkan ke playlist</string>
+    <string name="go_to_album">Buka album</string>
+    <string name="go_to_artist">Buka artis</string>
+    <string name="song_info">Info lagu</string>
+    <string name="share">Bagikan</string>
+    <string name="remove_from_playlist">Hapus dari playlist</string>
+    <string name="remove_from_queue">Hapus dari antrean</string>
+    <string name="add_to_favorites">Tambahkan ke favorit</string>
+    <string name="remove_from_favorites">Hapus dari favorit</string>
+    <string name="more_options">Opsi lainnya</string>
+    <string name="back">Kembali</string>
+
+    <!-- Pengurutan -->
+    <string name="sort_by">Urutkan menurut</string>
+    <string name="sort_title">Judul</string>
+    <string name="sort_artist">Artis</string>
+    <string name="sort_album">Album</string>
+    <string name="sort_duration">Durasi</string>
+    <string name="sort_date_added">Tanggal ditambahkan</string>
+    <string name="sort_name">Nama</string>
+    <string name="sort_song_count">Jumlah lagu</string>
+    <string name="sort_year">Tahun</string>
+    <string name="sort_ascending">Menaik</string>
+    <string name="sort_descending">Menurun</string>
+
+    <!-- Pencarian -->
+    <string name="search_hint">Lagu, album, artis…</string>
+    <string name="search_empty_title">Tidak ada hasil</string>
+    <string name="search_empty_message">Kami tidak menemukan apa pun untuk “%1$s”</string>
+    <string name="search_prompt">Ketik untuk mencari di pustaka Anda</string>
+
+    <!-- Izin -->
+    <string name="permission_title">Akses musik Anda</string>
+    <string name="permission_message">Aura memerlukan izin untuk membaca file audio yang tersimpan di perangkat Anda. Tidak ada data yang keluar dari ponsel Anda.</string>
+    <string name="permission_grant">Berikan izin</string>
+    <string name="permission_denied_message">Izin ditolak. Anda dapat mengaktifkannya dari setelan sistem.</string>
+    <string name="open_settings">Buka setelan</string>
+
+    <!-- Keadaan kosong -->
+    <string name="empty_songs_title">Belum ada musik</string>
+    <string name="empty_songs_message">Kami tidak menemukan file audio di perangkat Anda.</string>
+    <string name="empty_albums">Tidak ada album</string>
+    <string name="empty_artists">Tidak ada artis</string>
+    <string name="empty_folders">Tidak ada folder</string>
+    <string name="empty_playlists_title">Belum ada playlist</string>
+    <string name="empty_playlists_message">Buat satu dan mulai kumpulkan lagu favorit Anda.</string>
+    <string name="empty_playlist_message">Playlist ini kosong.</string>
+    <string name="empty_favorites_title">Belum ada favorit</string>
+    <string name="empty_favorites_message">Ketuk ikon hati pada lagu mana pun untuk menyimpannya di sini.</string>
+    <string name="empty_queue">Antrean kosong</string>
+
+    <!-- Playlist -->
+    <string name="new_playlist">Playlist baru</string>
+    <string name="save_queue_as_playlist">Simpan antrean sebagai playlist</string>
+    <string name="playlist_name">Nama playlist</string>
+    <string name="rename_playlist">Ganti nama playlist</string>
+    <string name="delete_playlist">Hapus playlist</string>
+    <string name="delete_playlist_message">“%1$s” akan dihapus. File audio Anda tidak akan tersentuh.</string>
+    <string name="delete_from_device">Hapus dari ponsel</string>
+    <string name="delete_song_title">Hapus lagu?</string>
+    <string name="delete_song_message">“%1$s” akan dihapus permanen dari ponsel Anda. Tindakan ini tidak bisa dibatalkan.</string>
+    <string name="msg_song_deleted">Lagu dihapus dari ponsel</string>
+    <string name="msg_song_delete_failed">Android tidak mengizinkan kami menghapus lagu itu</string>
+    <string name="create">Buat</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="delete">Hapus</string>
+    <string name="rename">Ganti nama</string>
+    <string name="close">Tutup</string>
+
+    <!-- Pesan singkat -->
+    <string name="msg_added_to_playlist">Ditambahkan ke “%1$s”</string>
+    <string name="msg_added_to_queue">Ditambahkan ke antrean</string>
+    <string name="msg_playing_next">Akan diputar berikutnya</string>
+    <string name="msg_playlist_created">Playlist dibuat</string>
+
+    <!-- Setelan -->
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Ikuti sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_dynamic_color">Warna dinamis</string>
+    <string name="settings_dynamic_color_desc">Gunakan warna dari wallpaper Anda (Android 12+)</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Default sistem</string>
+    <string name="settings_language_en">Inggris</string>
+    <string name="settings_language_es">Spanyol</string>
+
+    <string name="settings_library">Pustaka</string>
+    <string name="settings_ignore_short">Lewati klip pendek</string>
+    <string name="settings_ignore_short_desc">Sembunyikan file audio yang kurang dari 30 detik</string>
+    <string name="settings_rescan">Pindai ulang pustaka</string>
+
+    <string name="settings_playback">Pemutaran</string>
+    <string name="settings_equalizer">Ekualiser</string>
+    <string name="settings_equalizer_desc">Buka ekualiser sistem</string>
+    <string name="settings_equalizer_unavailable">Tidak ada ekualiser di perangkat ini</string>
+    <string name="settings_skip_silence">Lewati keheningan</string>
+    <string name="settings_skip_silence_desc">Lompati bagian audio yang senyap</string>
+
+    <string name="settings_about">Tentang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_desc">Pemutar musik lokal, tanpa iklan. Internet hanya digunakan saat Anda mencari lirik.</string>
+    <string name="about_credit">Dibuat oleh Camilo Calderón</string>
+    <string name="about_credit_desc">Ikuti saya di Instagram: @jotamilo12</string>
+
+    <!-- Timer tidur -->
+    <string name="sleep_timer">Timer tidur</string>
+    <string name="sleep_timer_minutes">%1$d mnt</string>
+    <string name="sleep_timer_end_of_track">Di akhir lagu saat ini</string>
+    <string name="sleep_timer_active">Berhenti dalam %1$s</string>
+    <string name="sleep_timer_cancel">Batalkan timer</string>
+
+    <!-- Lirik -->
+    <string name="lyrics">Lirik</string>
+    <string name="lyrics_searching">Mengambil lirik…</string>
+    <string name="lyrics_not_found_title">Lirik tidak ditemukan</string>
+    <string name="lyrics_not_found_message">Kami tidak menemukan lirik untuk lagu ini. Periksa tag judul dan artis pada file tersebut.</string>
+    <string name="lyrics_error_title">Kesalahan koneksi</string>
+    <string name="lyrics_error_message">Kami tidak dapat menghubungi layanan lirik. Periksa koneksi internet Anda lalu coba lagi.</string>
+    <string name="lyrics_instrumental">Lagu instrumental</string>
+
+    <!-- Sampul album daring -->
+    <string name="cover_search">Cari sampul album</string>
+    <string name="cover_found">Sampul diunduh</string>
+    <string name="cover_not_found">Tidak ada sampul untuk album ini</string>
+    <string name="cover_error">Tidak dapat menghubungi layanan sampul. Periksa koneksi Anda.</string>
+
+    <!-- Statistik mendengarkan -->
+    <string name="stats_title">Aktivitas mendengarkan</string>
+    <string name="stats_week">Minggu</string>
+    <string name="stats_month">Bulan</string>
+    <string name="stats_year">Tahun</string>
+    <string name="stats_all">Sepanjang waktu</string>
+    <string name="stats_plays">Pemutaran</string>
+    <string name="stats_songs">Lagu</string>
+    <string name="stats_artists">Artis</string>
+    <string name="stats_minutes">Menit didengarkan</string>
+    <string name="stats_minutes_value">%d mnt</string>
+    <string name="stats_top_songs">Lagu teratas</string>
+    <string name="stats_top_artists">Artis teratas</string>
+    <string name="stats_top_albums">Album teratas</string>
+    <string name="stats_number_one">Nomor satu Anda</string>
+    <string name="stats_trend">Aktivitas</string>
+    <string name="stats_streak">Hari berturut-turut</string>
+    <string name="stats_discoveries">Baru bagi Anda</string>
+    <string name="stats_busiest">Anda paling banyak mendengarkan pada %1$s, dengan %2$d menit.</string>
+    <string name="stats_change_up">%d%% lebih banyak dari periode sebelumnya</string>
+    <string name="stats_change_down">%d%% lebih sedikit dari periode sebelumnya</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">Belum ada apa-apa di sini</string>
+    <string name="stats_empty_message">Putar musik dan statistik Anda akan muncul di sini.</string>
+
+    <!-- Ekualiser -->
+    <string name="eq_enable">Aktifkan ekualiser</string>
+    <string name="eq_enable_desc">Berlaku untuk semua yang diputar aplikasi ini</string>
+    <string name="eq_custom">Kustom</string>
+    <string name="eq_bass_boost">Penguat bass</string>
+    <string name="eq_open_system">Buka ekualiser sistem</string>
+    <string name="eq_unavailable">Perangkat ini tidak menyediakan ekualiser.</string>
+    <string name="settings_equalizer_own_desc">Preset, band, dan penguat bass</string>
+
+    <!-- Widget -->
+    <string name="widget_description">Kontrol musik Anda dari layar utama</string>
+    <string name="widget_idle">Ketuk untuk membuka</string>
+
+    <!-- Warna tema -->
+    <string name="settings_accent">Warna tema</string>
+    <string name="settings_accent_desc">Pilih warna yang menjadi dasar seluruh aplikasi</string>
+    <string name="settings_accent_dynamic_hint">Ketuk sebuah warna untuk memakai warnamu, bukan warna wallpaper</string>
+
+    <!-- Mode suara -->
+    <string name="sound_mode">Mode suara</string>
+    <string name="sound_mode_normal">Normal</string>
+    <string name="sound_mode_karaoke">Karaoke</string>
+    <string name="sound_mode_podcast">Podcast</string>
+    <string name="sound_mode_normal_desc">Musik persis seperti saat direkam.</string>
+    <string name="sound_mode_karaoke_desc">Menghilangkan vokal utama dan menyisakan musiknya. Hasilnya bergantung pada rekaman; bass dan drum tetap dipertahankan.</string>
+    <string name="sound_mode_podcast_desc">Menonjolkan suara vokal dan menurunkan latar belakang, agar ucapan lebih mudah diikuti.</string>
+
+    <!-- Nada dering dan alarm -->
+    <string name="use_as_sound">Gunakan sebagai nada dering atau alarm</string>
+    <string name="use_as_ringtone">Jadikan nada dering</string>
+    <string name="use_as_alarm">Jadikan alarm</string>
+    <string name="use_as_notification">Jadikan suara notifikasi</string>
+    <string name="msg_sound_set">Selesai, lagu itu kini jadi suara baru Anda</string>
+    <string name="msg_sound_failed">Android tidak mengizinkan kami mengubah suara itu</string>
+    <string name="msg_sound_permission">Izinkan dulu Aura mengubah setelan sistem</string>
+
+    <!-- Mix yang disarankan -->
+    <string name="title_mixes">Dibuat untuk Anda</string>
+    <string name="mix_artist">Mix %s</string>
+    <string name="mix_decade">Era %s-an</string>
+    <string name="mix_rediscover">Temukan lagi</string>
+    <string name="mix_favorites">Favorit acak</string>
+    <string name="mix_fresh">Baru masuk</string>
+    <string name="mix_most_played">Diputar terus</string>
+    <string name="mix_save">Simpan sebagai playlist</string>
+
+    <string name="retry">Coba lagi</string>
+    <string name="clear_queue">Kosongkan antrean</string>
+    <string name="clear_queue_confirm">Ini akan menghentikan pemutaran dan mengosongkan antrean. Playlist dan favorit Anda tidak akan tersentuh.</string>
+
+    <!-- Informasi lagu -->
+    <string name="info_title">Judul</string>
+    <string name="info_artist">Artis</string>
+    <string name="info_album">Album</string>
+    <string name="info_track">Trek</string>
+    <string name="info_year">Tahun</string>
+    <string name="info_duration">Durasi</string>
+    <string name="info_format">Format</string>
+    <string name="info_size">Ukuran</string>
+    <string name="info_path">Lokasi</string>
+
+    <!-- Lain-lain -->
+    <string name="unknown_artist">Artis tidak dikenal</string>
+    <string name="unknown_album">Album tidak dikenal</string>
+    <string name="notification_channel_name">Pemutaran</string>
+    <string name="album_art">Sampul album</string>
+    <string name="loading_library">Membaca musik Anda…</string>
+    <string name="quick_shuffle">Acak semuanya</string>
+    <string name="quick_favorites">Favorit</string>
+    <string name="quick_folders">Folder</string>
+
+    <plurals name="songs_count">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <string name="playback_error_song">Tidak dapat memutar “%1$s”</string>
+    <string name="playback_error_generic">Masalah pemutaran</string>
+    <string name="sound_mode_experimental_note">Eksperimental: saat diaktifkan, pemutar beralih ke mesin audio khusus. Jika muncul pemberitahuan merah atau tidak ada suara, kembali ke Normal — mesin standar langsung kembali.</string>
+    <string name="sort_genre">Genre</string>
+    <string name="scan_genres">Membaca genre…</string>
+    <string name="scan_finishing">Menyusun pustaka Anda…</string>
+    <string name="scan_counter">%1$s dari %2$s lagu</string>
+    <string name="widget_name_bar">Bilah pemutar</string>
+    <string name="widget_name_mini">Sampul album</string>
+    <string name="widget_name_large">Pemutar besar</string>
+    <string name="widget_name_shuffle">Acak</string>
+    <string name="widget_desc_mini">Sampul dengan putar dan jeda, dalam satu kotak</string>
+    <string name="widget_desc_large">Sampul besar, favorit, dan semua kendali</string>
+    <string name="widget_desc_shuffle">Sekali ketuk dan seluruh pustaka diputar acak</string>
+</resources>

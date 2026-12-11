@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_songs">الأغاني</string>
+    <string name="nav_albums">الألبومات</string>
+    <string name="nav_artists">الفنانون</string>
+    <string name="nav_playlists">قوائم التشغيل</string>
+
+    <!-- Titles -->
+    <string name="title_folders">المجلدات</string>
+    <string name="title_search">البحث</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="title_queue">قائمة الانتظار</string>
+    <string name="title_favorites">المفضلة</string>
+    <string name="title_recently_played">شُغِّلت مؤخرًا</string>
+    <string name="title_most_played">الأكثر تشغيلًا</string>
+    <string name="title_recently_added">أُضيفت مؤخرًا</string>
+    <string name="title_now_playing">قيد التشغيل</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">صباح الخير</string>
+    <string name="greeting_afternoon">نهارك سعيد</string>
+    <string name="greeting_evening">مساء الخير</string>
+    <string name="greeting_subtitle">ماذا تودّ أن تسمع؟</string>
+
+    <!-- Playback -->
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+    <string name="play_all">تشغيل الكل</string>
+    <string name="shuffle_all">تشغيل الكل عشوائيًا</string>
+    <string name="repeat_off">إيقاف التكرار</string>
+    <string name="repeat_all">تكرار الكل</string>
+    <string name="repeat_one">تكرار الأغنية</string>
+    <string name="shuffle_on">التشغيل العشوائي مفعّل</string>
+    <string name="shuffle_off">التشغيل العشوائي متوقف</string>
+    <string name="playback_speed">سرعة التشغيل</string>
+    <string name="speed_value">%1$sx</string>
+    <string name="speed_normal">السرعة العادية</string>
+    <string name="speed_changed">سرعة مخصصة</string>
+    <string name="speed_slower">أبطأ</string>
+    <string name="speed_faster">أسرع</string>
+    <string name="speed_reset">العودة إلى العادية</string>
+    <string name="seek_forward_5">تقديم 5 ثوانٍ</string>
+    <string name="seek_back_5">إرجاع 5 ثوانٍ</string>
+
+    <!-- Song actions -->
+    <string name="play_next">تشغيلها بعد الحالية</string>
+    <string name="add_to_queue">إضافة إلى قائمة الانتظار</string>
+    <string name="add_to_playlist">إضافة إلى قائمة تشغيل</string>
+    <string name="go_to_album">الانتقال إلى الألبوم</string>
+    <string name="go_to_artist">الانتقال إلى الفنان</string>
+    <string name="song_info">معلومات المقطع</string>
+    <string name="share">مشاركة</string>
+    <string name="remove_from_playlist">إزالة من قائمة التشغيل</string>
+    <string name="remove_from_queue">إزالة من قائمة الانتظار</string>
+    <string name="add_to_favorites">إضافة إلى المفضلة</string>
+    <string name="remove_from_favorites">إزالة من المفضلة</string>
+    <string name="more_options">خيارات أخرى</string>
+    <string name="back">رجوع</string>
+
+    <!-- Sorting -->
+    <string name="sort_by">الترتيب حسب</string>
+    <string name="sort_title">العنوان</string>
+    <string name="sort_artist">الفنان</string>
+    <string name="sort_album">الألبوم</string>
+    <string name="sort_duration">المدة</string>
+    <string name="sort_date_added">تاريخ الإضافة</string>
+    <string name="sort_name">الاسم</string>
+    <string name="sort_song_count">عدد الأغاني</string>
+    <string name="sort_year">السنة</string>
+    <string name="sort_ascending">تصاعدي</string>
+    <string name="sort_descending">تنازلي</string>
+
+    <!-- Search -->
+    <string name="search_hint">أغانٍ أو ألبومات أو فنانون…</string>
+    <string name="search_empty_title">لا توجد نتائج</string>
+    <string name="search_empty_message">لم نعثر على أي شيء لـ «%1$s»</string>
+    <string name="search_prompt">اكتب للبحث في مكتبتك</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">الوصول إلى موسيقاك</string>
+    <string name="permission_message">يحتاج Aura إلى إذن لقراءة الملفات الصوتية المخزّنة على جهازك. لا يغادر أي شيء هاتفك أبدًا.</string>
+    <string name="permission_grant">منح الإذن</string>
+    <string name="permission_denied_message">تم رفض الإذن. يمكنك تفعيله من إعدادات النظام.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <!-- Empty states -->
+    <string name="empty_songs_title">لا توجد موسيقى بعد</string>
+    <string name="empty_songs_message">لم نعثر على أي ملفات صوتية على جهازك.</string>
+    <string name="empty_albums">لا توجد ألبومات</string>
+    <string name="empty_artists">لا يوجد فنانون</string>
+    <string name="empty_folders">لا توجد مجلدات</string>
+    <string name="empty_playlists_title">لا توجد قوائم تشغيل بعد</string>
+    <string name="empty_playlists_message">أنشئ واحدة وابدأ بتجميع مقاطعك المفضلة.</string>
+    <string name="empty_playlist_message">قائمة التشغيل هذه فارغة.</string>
+    <string name="empty_favorites_title">لا توجد مفضلات بعد</string>
+    <string name="empty_favorites_message">اضغط على القلب في أي مقطع لحفظه هنا.</string>
+    <string name="empty_queue">قائمة الانتظار فارغة</string>
+
+    <!-- Playlists -->
+    <string name="new_playlist">قائمة تشغيل جديدة</string>
+    <string name="save_queue_as_playlist">حفظ قائمة الانتظار كقائمة تشغيل</string>
+    <string name="playlist_name">اسم قائمة التشغيل</string>
+    <string name="rename_playlist">إعادة تسمية قائمة التشغيل</string>
+    <string name="delete_playlist">حذف قائمة التشغيل</string>
+    <string name="delete_playlist_message">سيتم حذف «%1$s». ستبقى ملفاتك الصوتية كما هي.</string>
+    <string name="delete_from_device">حذف من الهاتف</string>
+    <string name="delete_song_title">حذف الأغنية؟</string>
+    <string name="delete_song_message">سيتم حذف «%1$s» من هاتفك نهائيًا. لا يمكن التراجع عن ذلك.</string>
+    <string name="msg_song_deleted">تم حذف الأغنية من الهاتف</string>
+    <string name="msg_song_delete_failed">لم يسمح لنا Android بحذف تلك الأغنية</string>
+    <string name="create">إنشاء</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="rename">إعادة تسمية</string>
+    <string name="close">إغلاق</string>
+
+    <!-- Toasts / snackbars -->
+    <string name="msg_added_to_playlist">تمت الإضافة إلى «%1$s»</string>
+    <string name="msg_added_to_queue">تمت الإضافة إلى قائمة الانتظار</string>
+    <string name="msg_playing_next">سيتم تشغيلها بعد الحالية</string>
+    <string name="msg_playlist_created">تم إنشاء قائمة التشغيل</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme">السمة</string>
+    <string name="settings_theme_system">اتّباع النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_dynamic_color">الألوان الديناميكية</string>
+    <string name="settings_dynamic_color_desc">استخدام ألوان خلفية شاشتك (Android 12+)</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_system">لغة النظام</string>
+    <string name="settings_language_en">الإنجليزية</string>
+    <string name="settings_language_es">الإسبانية</string>
+
+    <string name="settings_library">المكتبة</string>
+    <string name="settings_ignore_short">تخطّي المقاطع القصيرة</string>
+    <string name="settings_ignore_short_desc">إخفاء الملفات الصوتية الأقصر من 30 ثانية</string>
+    <string name="settings_rescan">إعادة فحص المكتبة</string>
+
+    <string name="settings_playback">التشغيل</string>
+    <string name="settings_equalizer">المعادل الصوتي</string>
+    <string name="settings_equalizer_desc">فتح المعادل الصوتي للنظام</string>
+    <string name="settings_equalizer_unavailable">لا يتوفر معادل صوتي على هذا الجهاز</string>
+    <string name="settings_skip_silence">تخطّي الصمت</string>
+    <string name="settings_skip_silence_desc">تجاوز الأجزاء الصامتة من الصوت</string>
+
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="settings_about_desc">مشغّل موسيقى محلي بلا إعلانات. لا يُستخدم الإنترنت إلا عند البحث عن كلمات الأغاني.</string>
+    <string name="about_credit">من إنشاء Camilo Calderón</string>
+    <string name="about_credit_desc">تابعني على Instagram: @jotamilo12</string>
+
+    <!-- Sleep timer -->
+    <string name="sleep_timer">مؤقّت النوم</string>
+    <string name="sleep_timer_minutes">%1$d دقيقة</string>
+    <string name="sleep_timer_end_of_track">عند نهاية المقطع الحالي</string>
+    <string name="sleep_timer_active">يتوقف بعد %1$s</string>
+    <string name="sleep_timer_cancel">إلغاء المؤقّت</string>
+
+    <!-- Lyrics -->
+    <string name="lyrics">كلمات الأغنية</string>
+    <string name="lyrics_searching">جارٍ جلب الكلمات…</string>
+    <string name="lyrics_not_found_title">لم يتم العثور على الكلمات</string>
+    <string name="lyrics_not_found_message">لم نتمكن من العثور على كلمات هذا المقطع. تحقق من وسمَي العنوان والفنان في الملف.</string>
+    <string name="lyrics_error_title">خطأ في الاتصال</string>
+    <string name="lyrics_error_message">تعذّر الوصول إلى خدمة الكلمات. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</string>
+    <string name="lyrics_instrumental">مقطع موسيقي بلا غناء</string>
+
+    <!-- Online cover art -->
+    <string name="cover_search">البحث عن غلاف الألبوم</string>
+    <string name="cover_found">تم تنزيل الغلاف</string>
+    <string name="cover_not_found">لم يُعثر على غلاف لهذا الألبوم</string>
+    <string name="cover_error">تعذّر الوصول إلى خدمة الأغلفة. تحقق من اتصالك.</string>
+
+    <!-- Listening stats -->
+    <string name="stats_title">إحصاءات استماعك</string>
+    <string name="stats_week">أسبوع</string>
+    <string name="stats_month">شهر</string>
+    <string name="stats_year">سنة</string>
+    <string name="stats_all">كل الوقت</string>
+    <string name="stats_plays">مرات التشغيل</string>
+    <string name="stats_songs">الأغاني</string>
+    <string name="stats_artists">الفنانون</string>
+    <string name="stats_minutes">دقائق الاستماع</string>
+    <string name="stats_minutes_value">%d دقيقة</string>
+    <string name="stats_top_songs">أفضل الأغاني</string>
+    <string name="stats_top_artists">أفضل الفنانين</string>
+    <string name="stats_top_albums">أفضل الألبومات</string>
+    <string name="stats_number_one">أغنيتك الأولى</string>
+    <string name="stats_trend">النشاط</string>
+    <string name="stats_streak">أيام متتالية</string>
+    <string name="stats_discoveries">جديد بالنسبة إليك</string>
+    <string name="stats_busiest">أطول فترة استماع لك كانت %1$s، بواقع %2$d دقيقة.</string>
+    <string name="stats_change_up">%d%% أكثر من الفترة السابقة</string>
+    <string name="stats_change_down">%d%% أقل من الفترة السابقة</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">لا يوجد شيء هنا بعد</string>
+    <string name="stats_empty_message">شغّل بعض الموسيقى وستظهر إحصاءاتك هنا.</string>
+
+    <!-- Equalizer -->
+    <string name="eq_enable">تفعيل المعادل الصوتي</string>
+    <string name="eq_enable_desc">يُطبَّق على كل ما يشغّله التطبيق</string>
+    <string name="eq_custom">مخصّص</string>
+    <string name="eq_bass_boost">تعزيز الجهير</string>
+    <string name="eq_open_system">فتح المعادل الصوتي للنظام</string>
+    <string name="eq_unavailable">لا يوفّر هذا الجهاز معادلًا صوتيًا.</string>
+    <string name="settings_equalizer_own_desc">إعدادات مسبقة ونطاقات وتعزيز الجهير</string>
+
+    <!-- Widget -->
+    <string name="widget_description">تحكّم في موسيقاك من الشاشة الرئيسية</string>
+    <string name="widget_idle">اضغط للفتح</string>
+
+    <!-- Theme colors -->
+    <string name="settings_accent">لون السمة</string>
+    <string name="settings_accent_desc">اختر اللون الذي يُبنى عليه التطبيق بالكامل</string>
+    <string name="settings_accent_dynamic_hint">المس لونًا لاستخدام لونك بدلًا من لون الخلفية</string>
+
+    <!-- Sound modes -->
+    <string name="sound_mode">نمط الصوت</string>
+    <string name="sound_mode_normal">عادي</string>
+    <string name="sound_mode_karaoke">كاريوكي</string>
+    <string name="sound_mode_podcast">بودكاست</string>
+    <string name="sound_mode_normal_desc">الموسيقى تمامًا كما سُجّلت.</string>
+    <string name="sound_mode_karaoke_desc">يزيل الغناء الرئيسي ويُبقي الموسيقى. تعتمد النتيجة على التسجيل؛ ويُحافَظ على الجهير والطبول.</string>
+    <string name="sound_mode_podcast_desc">يُبرز الصوت البشري ويخفض الخلفية ليسهل تتبّع الكلام.</string>
+
+    <!-- Ringtone and alarm -->
+    <string name="use_as_sound">استخدامها كنغمة رنين أو منبّه</string>
+    <string name="use_as_ringtone">تعيين كنغمة رنين</string>
+    <string name="use_as_alarm">تعيين كنغمة منبّه</string>
+    <string name="use_as_notification">تعيين كصوت إشعار</string>
+    <string name="msg_sound_set">تم، أصبحت تلك الأغنية نغمتك الجديدة</string>
+    <string name="msg_sound_failed">لم يسمح لنا Android بتغيير تلك النغمة</string>
+    <string name="msg_sound_permission">اسمح لـ Aura أولًا بتغيير إعدادات النظام</string>
+
+    <!-- Suggested mixes -->
+    <string name="title_mixes">صُنع من أجلك</string>
+    <string name="mix_artist">مزيج %s</string>
+    <string name="mix_decade">أغاني حقبة %s</string>
+    <string name="mix_rediscover">اكتشفها من جديد</string>
+    <string name="mix_favorites">المفضلة عشوائيًا</string>
+    <string name="mix_fresh">إضافات جديدة</string>
+    <string name="mix_most_played">على التكرار</string>
+    <string name="mix_save">حفظ كقائمة تشغيل</string>
+
+    <string name="retry">حاول مرة أخرى</string>
+    <string name="clear_queue">إفراغ قائمة الانتظار</string>
+    <string name="clear_queue_confirm">سيؤدي هذا إلى إيقاف التشغيل وإفراغ قائمة الانتظار. ستبقى قوائم التشغيل والمفضلة كما هي.</string>
+
+    <!-- Track info -->
+    <string name="info_title">العنوان</string>
+    <string name="info_artist">الفنان</string>
+    <string name="info_album">الألبوم</string>
+    <string name="info_track">المقطع</string>
+    <string name="info_year">السنة</string>
+    <string name="info_duration">المدة</string>
+    <string name="info_format">الصيغة</string>
+    <string name="info_size">الحجم</string>
+    <string name="info_path">الموقع</string>
+
+    <!-- Misc -->
+    <string name="unknown_artist">فنان غير معروف</string>
+    <string name="unknown_album">ألبوم غير معروف</string>
+    <string name="notification_channel_name">التشغيل</string>
+    <string name="album_art">غلاف الألبوم</string>
+    <string name="loading_library">جارٍ قراءة موسيقاك…</string>
+    <string name="quick_shuffle">تشغيل كل شيء عشوائيًا</string>
+    <string name="quick_favorites">المفضلة</string>
+    <string name="quick_folders">المجلدات</string>
+
+    <plurals name="songs_count">
+        <item quantity="zero">%1$d أغنية</item>
+        <item quantity="one">%1$d أغنية</item>
+        <item quantity="two">%1$d أغنيتان</item>
+        <item quantity="few">%1$d أغانٍ</item>
+        <item quantity="many">%1$d أغنية</item>
+        <item quantity="other">%1$d أغنية</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="zero">%1$d ألبوم</item>
+        <item quantity="one">%1$d ألبوم</item>
+        <item quantity="two">%1$d ألبومان</item>
+        <item quantity="few">%1$d ألبومات</item>
+        <item quantity="many">%1$d ألبومًا</item>
+        <item quantity="other">%1$d ألبوم</item>
+    </plurals>
+    <string name="playback_error_song">تعذّر تشغيل «%1$s»</string>
+    <string name="playback_error_generic">مشكلة في التشغيل</string>
+    <string name="sound_mode_experimental_note">تجريبي: عند تفعيله يتحول المشغّل إلى محرك صوت خاص. إذا ظهر تنبيه أحمر أو توقف الصوت، فارجع إلى «عادي» ليعود المحرك القياسي فورًا.</string>
+    <string name="sort_genre">النوع</string>
+    <string name="scan_genres">قراءة الأنواع…</string>
+    <string name="scan_finishing">ترتيب مكتبتك…</string>
+    <string name="scan_counter">%1$s من %2$s أغنية</string>
+    <string name="widget_name_bar">شريط المشغل</string>
+    <string name="widget_name_mini">غلاف الألبوم</string>
+    <string name="widget_name_large">مشغل كبير</string>
+    <string name="widget_name_shuffle">عشوائي</string>
+    <string name="widget_desc_mini">الغلاف مع التشغيل والإيقاف في مربع واحد</string>
+    <string name="widget_desc_large">غلاف كبير ومفضلة وكل عناصر التحكم</string>
+    <string name="widget_desc_shuffle">لمسة واحدة وتُشغَّل مكتبتك كاملة بترتيب عشوائي</string>
+</resources>

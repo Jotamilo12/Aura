@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_songs">Titel</string>
+    <string name="nav_albums">Alben</string>
+    <string name="nav_artists">Interpreten</string>
+    <string name="nav_playlists">Playlists</string>
+
+    <!-- Titel -->
+    <string name="title_folders">Ordner</string>
+    <string name="title_search">Suche</string>
+    <string name="title_settings">Einstellungen</string>
+    <string name="title_queue">Warteschlange</string>
+    <string name="title_favorites">Favoriten</string>
+    <string name="title_recently_played">Zuletzt gespielt</string>
+    <string name="title_most_played">Am häufigsten gespielt</string>
+    <string name="title_recently_added">Zuletzt hinzugefügt</string>
+    <string name="title_now_playing">Aktuelle Wiedergabe</string>
+
+    <!-- Begrüßungen -->
+    <string name="greeting_morning">Guten Morgen</string>
+    <string name="greeting_afternoon">Guten Tag</string>
+    <string name="greeting_evening">Guten Abend</string>
+    <string name="greeting_subtitle">Worauf hast du gerade Lust?</string>
+
+    <!-- Wiedergabe -->
+    <string name="play">Wiedergabe</string>
+    <string name="pause">Pause</string>
+    <string name="next">Weiter</string>
+    <string name="previous">Zurück</string>
+    <string name="play_all">Alle abspielen</string>
+    <string name="shuffle_all">Alle zufällig abspielen</string>
+    <string name="repeat_off">Wiederholen aus</string>
+    <string name="repeat_all">Alle wiederholen</string>
+    <string name="repeat_one">Titel wiederholen</string>
+    <string name="shuffle_on">Zufallswiedergabe an</string>
+    <string name="shuffle_off">Zufallswiedergabe aus</string>
+    <string name="playback_speed">Wiedergabegeschwindigkeit</string>
+    <string name="speed_value">%1$sx</string>
+    <string name="speed_normal">Normale Geschwindigkeit</string>
+    <string name="speed_changed">Angepasste Geschwindigkeit</string>
+    <string name="speed_slower">Langsamer</string>
+    <string name="speed_faster">Schneller</string>
+    <string name="speed_reset">Zurück zu normal</string>
+    <string name="seek_forward_5">5 Sekunden vor</string>
+    <string name="seek_back_5">5 Sekunden zurück</string>
+
+    <!-- Titelaktionen -->
+    <string name="play_next">Als Nächstes abspielen</string>
+    <string name="add_to_queue">Zur Warteschlange hinzufügen</string>
+    <string name="add_to_playlist">Zur Playlist hinzufügen</string>
+    <string name="go_to_album">Zum Album</string>
+    <string name="go_to_artist">Zum Interpreten</string>
+    <string name="song_info">Titelinfos</string>
+    <string name="share">Teilen</string>
+    <string name="remove_from_playlist">Aus Playlist entfernen</string>
+    <string name="remove_from_queue">Aus Warteschlange entfernen</string>
+    <string name="add_to_favorites">Zu Favoriten hinzufügen</string>
+    <string name="remove_from_favorites">Aus Favoriten entfernen</string>
+    <string name="more_options">Weitere Optionen</string>
+    <string name="back">Zurück</string>
+
+    <!-- Sortierung -->
+    <string name="sort_by">Sortieren nach</string>
+    <string name="sort_title">Titel</string>
+    <string name="sort_artist">Interpret</string>
+    <string name="sort_album">Album</string>
+    <string name="sort_duration">Dauer</string>
+    <string name="sort_date_added">Hinzugefügt am</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_song_count">Anzahl der Titel</string>
+    <string name="sort_year">Jahr</string>
+    <string name="sort_ascending">Aufsteigend</string>
+    <string name="sort_descending">Absteigend</string>
+
+    <!-- Suche -->
+    <string name="search_hint">Titel, Alben, Interpreten …</string>
+    <string name="search_empty_title">Keine Ergebnisse</string>
+    <string name="search_empty_message">Für „%1$s“ haben wir nichts gefunden</string>
+    <string name="search_prompt">Tippe, um deine Bibliothek zu durchsuchen</string>
+
+    <!-- Berechtigungen -->
+    <string name="permission_title">Zugriff auf deine Musik</string>
+    <string name="permission_message">Aura braucht die Berechtigung, die Audiodateien auf deinem Gerät zu lesen. Nichts verlässt jemals dein Handy.</string>
+    <string name="permission_grant">Berechtigung erteilen</string>
+    <string name="permission_denied_message">Berechtigung verweigert. Du kannst sie in den Systemeinstellungen aktivieren.</string>
+    <string name="open_settings">Einstellungen öffnen</string>
+
+    <!-- Leere Zustände -->
+    <string name="empty_songs_title">Noch keine Musik</string>
+    <string name="empty_songs_message">Wir haben keine Audiodateien auf deinem Gerät gefunden.</string>
+    <string name="empty_albums">Keine Alben</string>
+    <string name="empty_artists">Keine Interpreten</string>
+    <string name="empty_folders">Keine Ordner</string>
+    <string name="empty_playlists_title">Noch keine Playlists</string>
+    <string name="empty_playlists_message">Erstelle eine und sammle darin deine Lieblingstitel.</string>
+    <string name="empty_playlist_message">Diese Playlist ist leer.</string>
+    <string name="empty_favorites_title">Noch keine Favoriten</string>
+    <string name="empty_favorites_message">Tippe bei einem Titel auf das Herz, um ihn hier zu speichern.</string>
+    <string name="empty_queue">Die Warteschlange ist leer</string>
+
+    <!-- Playlists -->
+    <string name="new_playlist">Neue Playlist</string>
+    <string name="save_queue_as_playlist">Warteschlange als Playlist speichern</string>
+    <string name="playlist_name">Name der Playlist</string>
+    <string name="rename_playlist">Playlist umbenennen</string>
+    <string name="delete_playlist">Playlist löschen</string>
+    <string name="delete_playlist_message">„%1$s“ wird gelöscht. Deine Audiodateien bleiben unangetastet.</string>
+    <string name="delete_from_device">Vom Handy löschen</string>
+    <string name="delete_song_title">Song löschen?</string>
+    <string name="delete_song_message">„%1$s“ wird endgültig von deinem Handy gelöscht. Das lässt sich nicht rückgängig machen.</string>
+    <string name="msg_song_deleted">Song vom Handy gelöscht</string>
+    <string name="msg_song_delete_failed">Android hat das Löschen dieses Songs nicht zugelassen</string>
+    <string name="create">Erstellen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="delete">Löschen</string>
+    <string name="rename">Umbenennen</string>
+    <string name="close">Schließen</string>
+
+    <!-- Toasts / Snackbars -->
+    <string name="msg_added_to_playlist">Zu „%1$s“ hinzugefügt</string>
+    <string name="msg_added_to_queue">Zur Warteschlange hinzugefügt</string>
+    <string name="msg_playing_next">Wird als Nächstes abgespielt</string>
+    <string name="msg_playlist_created">Playlist erstellt</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_appearance">Darstellung</string>
+    <string name="settings_theme">Design</string>
+    <string name="settings_theme_system">Systemeinstellung folgen</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+    <string name="settings_dynamic_color">Dynamische Farben</string>
+    <string name="settings_dynamic_color_desc">Farben deines Hintergrundbilds verwenden (Android 12+)</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_system">Systemstandard</string>
+    <string name="settings_language_en">Englisch</string>
+    <string name="settings_language_es">Spanisch</string>
+
+    <string name="settings_library">Bibliothek</string>
+    <string name="settings_ignore_short">Kurze Clips überspringen</string>
+    <string name="settings_ignore_short_desc">Audiodateien unter 30 Sekunden ausblenden</string>
+    <string name="settings_rescan">Bibliothek neu einlesen</string>
+
+    <string name="settings_playback">Wiedergabe</string>
+    <string name="settings_equalizer">Equalizer</string>
+    <string name="settings_equalizer_desc">System-Equalizer öffnen</string>
+    <string name="settings_equalizer_unavailable">Auf diesem Gerät ist kein Equalizer verfügbar</string>
+    <string name="settings_skip_silence">Stille überspringen</string>
+    <string name="settings_skip_silence_desc">Stille Passagen im Audio überspringen</string>
+
+    <string name="settings_about">Über die App</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_desc">Lokaler Musikplayer, ohne Werbung. Das Internet wird nur genutzt, wenn du Songtexte suchst.</string>
+    <string name="about_credit">Erstellt von Camilo Calderón</string>
+    <string name="about_credit_desc">Folge mir auf Instagram: @jotamilo12</string>
+
+    <!-- Sleeptimer -->
+    <string name="sleep_timer">Sleeptimer</string>
+    <string name="sleep_timer_minutes">%1$d Min.</string>
+    <string name="sleep_timer_end_of_track">Ende des aktuellen Titels</string>
+    <string name="sleep_timer_active">Stoppt in %1$s</string>
+    <string name="sleep_timer_cancel">Timer abbrechen</string>
+
+    <!-- Songtexte -->
+    <string name="lyrics">Songtext</string>
+    <string name="lyrics_searching">Songtext wird geladen …</string>
+    <string name="lyrics_not_found_title">Songtext nicht gefunden</string>
+    <string name="lyrics_not_found_message">Wir haben keinen Songtext für diesen Titel gefunden. Prüfe die Titel- und Interpret-Tags der Datei.</string>
+    <string name="lyrics_error_title">Verbindungsfehler</string>
+    <string name="lyrics_error_message">Wir konnten den Songtext-Dienst nicht erreichen. Prüfe deine Internetverbindung und versuche es erneut.</string>
+    <string name="lyrics_instrumental">Instrumentalstück</string>
+
+    <!-- Cover aus dem Netz -->
+    <string name="cover_search">Albumcover suchen</string>
+    <string name="cover_found">Cover heruntergeladen</string>
+    <string name="cover_not_found">Kein Cover für dieses Album gefunden</string>
+    <string name="cover_error">Wir konnten den Cover-Dienst nicht erreichen. Prüfe deine Verbindung.</string>
+
+    <!-- Hörstatistiken -->
+    <string name="stats_title">Dein Hörverhalten</string>
+    <string name="stats_week">Woche</string>
+    <string name="stats_month">Monat</string>
+    <string name="stats_year">Jahr</string>
+    <string name="stats_all">Gesamter Zeitraum</string>
+    <string name="stats_plays">Wiedergaben</string>
+    <string name="stats_songs">Titel</string>
+    <string name="stats_artists">Interpreten</string>
+    <string name="stats_minutes">Gehörte Minuten</string>
+    <string name="stats_minutes_value">%d Min.</string>
+    <string name="stats_top_songs">Top-Titel</string>
+    <string name="stats_top_artists">Top-Interpreten</string>
+    <string name="stats_top_albums">Top-Alben</string>
+    <string name="stats_number_one">Deine Nummer eins</string>
+    <string name="stats_trend">Aktivität</string>
+    <string name="stats_streak">Tage in Folge</string>
+    <string name="stats_discoveries">Neu für dich</string>
+    <string name="stats_busiest">Dein stärkster Zeitraum war %1$s, mit %2$d Minuten.</string>
+    <string name="stats_change_up">%d%% mehr als im Zeitraum davor</string>
+    <string name="stats_change_down">%d%% weniger als im Zeitraum davor</string>
+    <string name="stats_play_count">×%d</string>
+    <string name="stats_empty_title">Hier ist noch nichts</string>
+    <string name="stats_empty_message">Spiele etwas Musik ab, dann erscheinen hier deine Statistiken.</string>
+
+    <!-- Equalizer -->
+    <string name="eq_enable">Equalizer aktivieren</string>
+    <string name="eq_enable_desc">Gilt für alles, was die App abspielt</string>
+    <string name="eq_custom">Benutzerdefiniert</string>
+    <string name="eq_bass_boost">Bassverstärkung</string>
+    <string name="eq_open_system">System-Equalizer öffnen</string>
+    <string name="eq_unavailable">Dieses Gerät stellt keinen Equalizer bereit.</string>
+    <string name="settings_equalizer_own_desc">Presets, Bänder und Bassverstärkung</string>
+
+    <!-- Widget -->
+    <string name="widget_description">Steuere deine Musik direkt vom Startbildschirm</string>
+    <string name="widget_idle">Zum Öffnen tippen</string>
+
+    <!-- Designfarben -->
+    <string name="settings_accent">Designfarbe</string>
+    <string name="settings_accent_desc">Wähle die Farbe, um die herum die ganze App aufgebaut ist</string>
+    <string name="settings_accent_dynamic_hint">Tippe eine Farbe an, um deine statt der des Hintergrundbilds zu nutzen</string>
+
+    <!-- Klangmodi -->
+    <string name="sound_mode">Klangmodus</string>
+    <string name="sound_mode_normal">Normal</string>
+    <string name="sound_mode_karaoke">Karaoke</string>
+    <string name="sound_mode_podcast">Podcast</string>
+    <string name="sound_mode_normal_desc">Die Musik genau so, wie sie aufgenommen wurde.</string>
+    <string name="sound_mode_karaoke_desc">Entfernt den Leadgesang und behält die Musik. Das Ergebnis hängt von der Aufnahme ab; Bass und Schlagzeug bleiben erhalten.</string>
+    <string name="sound_mode_podcast_desc">Hebt die Stimme hervor und senkt den Hintergrund, damit Sprache leichter zu verstehen ist.</string>
+
+    <!-- Klingelton und Wecker -->
+    <string name="use_as_sound">Als Klingelton oder Weckton verwenden</string>
+    <string name="use_as_ringtone">Als Klingelton festlegen</string>
+    <string name="use_as_alarm">Als Weckton festlegen</string>
+    <string name="use_as_notification">Als Benachrichtigungston festlegen</string>
+    <string name="msg_sound_set">Fertig, dieser Titel ist dein neuer Ton</string>
+    <string name="msg_sound_failed">Android hat die Änderung dieses Tons nicht zugelassen</string>
+    <string name="msg_sound_permission">Erlaube Aura zuerst, die Systemeinstellungen zu ändern</string>
+
+    <!-- Vorgeschlagene Mixe -->
+    <string name="title_mixes">Für dich gemacht</string>
+    <string name="mix_artist">%s-Mix</string>
+    <string name="mix_decade">Die %ser</string>
+    <string name="mix_rediscover">Wiederentdecken</string>
+    <string name="mix_favorites">Favoriten-Shuffle</string>
+    <string name="mix_fresh">Neu dazugekommen</string>
+    <string name="mix_most_played">In Dauerschleife</string>
+    <string name="mix_save">Als Playlist speichern</string>
+
+    <string name="retry">Erneut versuchen</string>
+    <string name="clear_queue">Warteschlange leeren</string>
+    <string name="clear_queue_confirm">Das stoppt die Wiedergabe und leert die Warteschlange. Deine Playlists und Favoriten bleiben unangetastet.</string>
+
+    <!-- Titelinfos -->
+    <string name="info_title">Titel</string>
+    <string name="info_artist">Interpret</string>
+    <string name="info_album">Album</string>
+    <string name="info_track">Track</string>
+    <string name="info_year">Jahr</string>
+    <string name="info_duration">Dauer</string>
+    <string name="info_format">Format</string>
+    <string name="info_size">Größe</string>
+    <string name="info_path">Speicherort</string>
+
+    <!-- Sonstiges -->
+    <string name="unknown_artist">Unbekannter Interpret</string>
+    <string name="unknown_album">Unbekanntes Album</string>
+    <string name="notification_channel_name">Wiedergabe</string>
+    <string name="album_art">Albumcover</string>
+    <string name="loading_library">Deine Musik wird gelesen …</string>
+    <string name="quick_shuffle">Alles zufällig abspielen</string>
+    <string name="quick_favorites">Favoriten</string>
+    <string name="quick_folders">Ordner</string>
+
+    <plurals name="songs_count">
+        <item quantity="one">%1$d Titel</item>
+        <item quantity="other">%1$d Titel</item>
+    </plurals>
+    <plurals name="albums_count">
+        <item quantity="one">%1$d Album</item>
+        <item quantity="other">%1$d Alben</item>
+    </plurals>
+    <string name="playback_error_song">„%1$s“ konnte nicht abgespielt werden</string>
+    <string name="playback_error_generic">Wiedergabeproblem</string>
+    <string name="sound_mode_experimental_note">Experimentell: Beim Aktivieren wechselt der Player zu einer speziellen Audio-Engine. Erscheint ein roter Hinweis oder bleibt der Ton aus, wechsle zurück zu Normal – die Standard-Engine kehrt sofort zurück.</string>
+    <string name="sort_genre">Genre</string>
+    <string name="scan_genres">Genres werden gelesen…</string>
+    <string name="scan_finishing">Bibliothek wird sortiert…</string>
+    <string name="scan_counter">%1$s von %2$s Titeln</string>
+    <string name="widget_name_bar">Player-Leiste</string>
+    <string name="widget_name_mini">Cover</string>
+    <string name="widget_name_large">Grosser Player</string>
+    <string name="widget_name_shuffle">Zufall</string>
+    <string name="widget_desc_mini">Das Cover mit Play und Pause in einer Kachel</string>
+    <string name="widget_desc_large">Grosses Cover, Favorit und alle Bedienelemente</string>
+    <string name="widget_desc_shuffle">Ein Tippen und deine ganze Bibliothek läuft zufällig</string>
+</resources>

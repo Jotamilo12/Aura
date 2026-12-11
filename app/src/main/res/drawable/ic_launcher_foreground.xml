@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Aura: una estela de luz que gira alrededor de una onda de sonido.
+  La cola nace gruesa y se va apagando, como el halo que da nombre a la app;
+  dentro, cinco barras de ecualizador dicen de que va sin necesidad de texto.
+  Todo cabe en la zona segura del icono adaptativo y aguanta en monocromo.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- La estela se dibuja empezando en el eje X para que el degradado circular
+         case con ella; luego el grupo la gira hasta su sitio. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="205">
+        <path android:pathData="M86.10,54.00L85.90,57.03L85.42,60.01L84.66,62.94L83.63,65.77L82.34,68.49L80.80,71.08L79.03,73.50L77.04,75.74L74.85,77.77L72.48,79.59L69.95,81.18L67.30,82.51L64.53,83.59L61.67,84.40L58.76,84.94L55.82,85.19L52.87,85.17L49.94,84.87L47.05,84.30L44.24,83.46L41.52,82.36L38.93,81.01L36.48,79.42L34.19,77.61L32.09,75.60L30.19,73.40L28.51,71.03L27.06,68.53L25.86,65.90L24.91,63.17L24.23,60.37L23.81,57.53L23.67,54.66L23.79,51.80L24.19,48.97L24.85,46.19L25.77,43.49L26.93,40.90L28.34,38.43L29.96,36.11L31.80,33.95L33.83,31.98L36.03,30.22L38.38,28.68L40.86,27.36L43.46,26.29L46.13,25.47L48.87,24.91L51.64,24.61L54.43,24.57L57.20,24.79L59.93,25.28L62.60,26.02L65.18,27.00L67.66,28.23L70.00,29.68L72.19,31.34L74.21,33.19L76.04,35.23L77.67,37.42L77.02,37.88L75.35,35.82L73.50,33.92L71.49,32.21L69.32,30.70L67.03,29.41L64.63,28.33L62.15,27.50L59.60,26.90L57.01,26.54L54.40,26.44L51.80,26.57L49.23,26.96L46.71,27.58L44.27,28.44L41.93,29.52L39.70,30.81L37.60,32.31L35.66,33.99L33.90,35.85L32.32,37.86L30.93,40.00L29.76,42.27L28.81,44.63L28.09,47.06L27.61,49.54L27.36,52.06L27.35,54.58L27.57,57.09L28.03,59.56L28.73,61.97L29.64,64.30L30.77,66.53L32.10,68.63L33.62,70.60L35.32,72.41L37.17,74.06L39.17,75.51L41.29,76.77L43.52,77.82L45.83,78.65L48.21,79.26L50.62,79.64L53.06,79.79L55.50,79.71L57.91,79.40L60.28,78.87L62.58,78.11L64.79,77.15L66.90,75.98L68.89,74.62L70.73,73.08L72.42,71.38L73.94,69.53L75.27,67.55L76.41,65.46L77.34,63.27L78.06,61.01L78.56,58.70L78.84,56.36L78.90,54.00Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="sweep"
+                    android:centerX="54"
+                    android:centerY="54">
+                    <item android:offset="0.00" android:color="#FFFFFFFF" />
+                    <item android:offset="0.45" android:color="#B3FFFFFF" />
+                    <item android:offset="0.78" android:color="#40FFFFFF" />
+                    <item android:offset="0.903" android:color="#00FFFFFF" />
+                    <item android:offset="1.00" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Onda de sonido -->
+        <path
+            android:pathData="M34.6,51.70 L34.6,56.30"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M44.3,47.20 L44.3,60.80"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M54.0,42.70 L54.0,65.30"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M63.7,48.70 L63.7,59.30"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M73.4,52.70 L73.4,55.30"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6.4"
+            android:strokeLineCap="round" />
+</vector>
